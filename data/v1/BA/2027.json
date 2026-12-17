@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BA",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Nova godina"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Nova godina"
+    },
+    {
+      "date": "2027-01-07",
+      "name": "Božić (Pravoslavni)"
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Ramazanski Bajram (procijenjeno)"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Uskrsni ponedjeljak (Katolički)"
+    },
+    {
+      "date": "2027-04-30",
+      "name": "Veliki petak (Pravoslavni)"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Međunarodni praznik rada"
+    },
+    {
+      "date": "2027-05-02",
+      "name": "Međunarodni praznik rada"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Kurban Bajram (procijenjeno)"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Božić (Katolički)"
+    }
+  ]
+}

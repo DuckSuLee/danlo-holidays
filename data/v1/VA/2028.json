@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "VA",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Solennità di Maria Santissima Madre di Dio"
+    },
+    {
+      "date": "2028-01-06",
+      "name": "Epifania del Signore"
+    },
+    {
+      "date": "2028-02-11",
+      "name": "Anniversario della istituzione dello Stato della Città del Vaticano"
+    },
+    {
+      "date": "2028-03-19",
+      "name": "San Giuseppe"
+    },
+    {
+      "date": "2028-04-13",
+      "name": "Giovedì Santo"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Venerdì Santo"
+    },
+    {
+      "date": "2028-04-15",
+      "name": "Sabato Santo"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "Pasqua di Resurrezione"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Lunedì dell'Angelo"
+    },
+    {
+      "date": "2028-04-18",
+      "name": "Martedì in Albis"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "San Giuseppe Artigiano"
+    },
+    {
+      "date": "2028-05-08",
+      "name": "Anniversario dell'Elezione del Santo Padre"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Ascensione del Signore"
+    },
+    {
+      "date": "2028-06-04",
+      "name": "Solennità della Pentecoste"
+    },
+    {
+      "date": "2028-06-11",
+      "name": "Solennità della Santissima Trinità"
+    },
+    {
+      "date": "2028-06-15",
+      "name": "Corpus Domini"
+    },
+    {
+      "date": "2028-06-29",
+      "name": "Santi Pietro e Paolo"
+    },
+    {
+      "date": "2028-08-14",
+      "name": "Vigilia dell'Assunzione di Maria Santissima"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Assunzione di Maria Santissima"
+    },
+    {
+      "date": "2028-08-16",
+      "name": "Giorno Successivo all'Assunzione di Maria Santissima"
+    },
+    {
+      "date": "2028-09-17",
+      "name": "Onomastico del Santo Padre"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Tutti i Santi"
+    },
+    {
+      "date": "2028-11-02",
+      "name": "Tutti i Fedeli Defunti"
+    },
+    {
+      "date": "2028-12-08",
+      "name": "Immacolata Concezione"
+    },
+    {
+      "date": "2028-12-24",
+      "name": "Vigilia di Natale"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Natale"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Santo Stefano"
+    },
+    {
+      "date": "2028-12-27",
+      "name": "San Giovanni"
+    },
+    {
+      "date": "2028-12-31",
+      "name": "Ultimo giorno dell'anno"
+    }
+  ]
+}

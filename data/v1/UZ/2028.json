@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "UZ",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Yangi yil"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "Yangi yil (koʻchirilgan)"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Roʻza hayit (taxminiy)"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Roʻza hayit (koʻchirilgan, taxminiy)"
+    },
+    {
+      "date": "2028-03-08",
+      "name": "Xotin-qizlar kuni"
+    },
+    {
+      "date": "2028-03-21",
+      "name": "Navroʻz bayrami"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Qurbon hayit (taxminiy)"
+    },
+    {
+      "date": "2028-05-09",
+      "name": "Xotira va qadrlash kuni"
+    },
+    {
+      "date": "2028-09-01",
+      "name": "Mustaqillik kuni"
+    },
+    {
+      "date": "2028-10-01",
+      "name": "Oʻqituvchi va murabbiylar kuni"
+    },
+    {
+      "date": "2028-10-02",
+      "name": "Oʻqituvchi va murabbiylar kuni (koʻchirilgan)"
+    },
+    {
+      "date": "2028-12-08",
+      "name": "Oʻzbekiston Respublikasi Konstitutsiyasi kuni"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "DJ",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Nouvel an"
+    },
+    {
+      "date": "2026-01-16",
+      "name": "Al Isra et Al Mirague (estimé)"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Eid al-Fitr (estimé)"
+    },
+    {
+      "date": "2026-03-21",
+      "name": "Eid al-Fitr deuxième jour (estimé)"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "2026-05-26",
+      "name": "Arafat (estimé)"
+    },
+    {
+      "date": "2026-05-27",
+      "name": "Eid al-Adha (estimé)"
+    },
+    {
+      "date": "2026-05-28",
+      "name": "Eid al-Adha deuxième jour (estimé)"
+    },
+    {
+      "date": "2026-06-16",
+      "name": "Nouvel an musulman (estimé)"
+    },
+    {
+      "date": "2026-06-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "2026-06-28",
+      "name": "Fête de l'indépendance deuxième jour"
+    },
+    {
+      "date": "2026-08-25",
+      "name": "Anniversaire du prophète Muhammad (estimé)"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Noël"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "NA",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "2027-05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "2027-05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "2027-05-28",
+      "name": "Genocide Remembrance Day"
+    },
+    {
+      "date": "2027-08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "2027-12-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Family Day"
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Family Day (observed)"
+    }
+  ]
+}

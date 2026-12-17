@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MC",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Le jour de l'An"
+    },
+    {
+      "date": "2026-01-27",
+      "name": "Le jour de la Sainte-Dévote"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Le Lundi de Pâques"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Le jour de la Fête du Travail"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "Le jour de l'Ascension"
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Le Lundi de Pentecôte"
+    },
+    {
+      "date": "2026-06-04",
+      "name": "Le jour de la Fête Dieu"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Le jour de l'Assomption"
+    },
+    {
+      "date": "2026-11-01",
+      "name": "Le jour de la Toussaint"
+    },
+    {
+      "date": "2026-11-02",
+      "name": "Le jour de la Toussaint (reporté)"
+    },
+    {
+      "date": "2026-11-19",
+      "name": "Le jour de la Fête de S.A.S. le Prince Souverain"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Le jour de l'Immaculée Conception"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Le jour de Noël"
+    }
+  ]
+}

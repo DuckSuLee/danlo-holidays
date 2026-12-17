@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "DO",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-01-10",
+      "name": "Día de los Santos Reyes"
+    },
+    {
+      "date": "2028-01-21",
+      "name": "Día de la Altagracia"
+    },
+    {
+      "date": "2028-01-24",
+      "name": "Día de Duarte"
+    },
+    {
+      "date": "2028-02-27",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2028-06-15",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "2028-08-16",
+      "name": "Día de la Restauración"
+    },
+    {
+      "date": "2028-09-24",
+      "name": "Día de las Mercedes"
+    },
+    {
+      "date": "2028-11-06",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Día de Navidad"
+    }
+  ]
+}

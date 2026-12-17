@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AQ",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2026-06-21",
+      "name": "Midwinter Day"
+    },
+    {
+      "date": "2026-12-01",
+      "name": "Antarctica Day"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

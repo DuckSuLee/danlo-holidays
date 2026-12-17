@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MH",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2026-03-01",
+      "name": "Nuclear Victims Remembrance Day"
+    },
+    {
+      "date": "2026-03-02",
+      "name": "Nuclear Victims Remembrance Day Holiday"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "2026-07-03",
+      "name": "Fisherman's Day"
+    },
+    {
+      "date": "2026-09-04",
+      "name": "Dri-jerbal Day"
+    },
+    {
+      "date": "2026-09-25",
+      "name": "Manit Day"
+    },
+    {
+      "date": "2026-11-17",
+      "name": "President's Day"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Gospel Day"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

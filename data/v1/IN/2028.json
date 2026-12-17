@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "IN",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-26",
+      "name": "Republic Day"
+    },
+    {
+      "date": "2028-02-23",
+      "name": "Maha Shivaratri"
+    },
+    {
+      "date": "2028-02-27",
+      "name": "Id-ul-Fitr (estimated)"
+    },
+    {
+      "date": "2028-03-11",
+      "name": "Holi"
+    },
+    {
+      "date": "2028-04-03",
+      "name": "Ram Navami"
+    },
+    {
+      "date": "2028-04-07",
+      "name": "Mahavir Jayanti"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Dr. B. R. Ambedkar's Jayanti; Good Friday"
+    },
+    {
+      "date": "2028-05-06",
+      "name": "Id-ul-Zuha (Bakrid) (estimated)"
+    },
+    {
+      "date": "2028-05-08",
+      "name": "Buddha Purnima"
+    },
+    {
+      "date": "2028-06-04",
+      "name": "Muharram (estimated)"
+    },
+    {
+      "date": "2028-08-04",
+      "name": "Milad-un-Nabi (estimated)"
+    },
+    {
+      "date": "2028-08-13",
+      "name": "Janmashtami (Vaishnava)"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2028-09-27",
+      "name": "Dussehra"
+    },
+    {
+      "date": "2028-10-02",
+      "name": "Mahatma Gandhi's Jayanti"
+    },
+    {
+      "date": "2028-10-17",
+      "name": "Diwali (Deepavali)"
+    },
+    {
+      "date": "2028-11-02",
+      "name": "Guru Nanak's Jayanti"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas"
+    }
+  ]
+}

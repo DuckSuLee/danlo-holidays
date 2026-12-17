@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BE",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Nieuwjaar"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Pasen"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Paasmaandag"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Dag van de Arbeid"
+    },
+    {
+      "date": "2025-05-29",
+      "name": "O. L. H. Hemelvaart"
+    },
+    {
+      "date": "2025-06-08",
+      "name": "Pinksteren"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Pinkstermaandag"
+    },
+    {
+      "date": "2025-07-21",
+      "name": "Nationale feestdag"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "O. L. V. Hemelvaart"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "Allerheiligen"
+    },
+    {
+      "date": "2025-11-11",
+      "name": "Wapenstilstand"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Kerstmis"
+    }
+  ]
+}

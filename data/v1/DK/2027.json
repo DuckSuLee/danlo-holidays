@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "DK",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Nytårsdag"
+    },
+    {
+      "date": "2027-03-25",
+      "name": "Skærtorsdag"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Langfredag"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Påskedag"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Anden påskedag"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Kristi himmelfartsdag"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Pinsedag"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Anden pinsedag"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Juledag"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Anden juledag"
+    }
+  ]
+}

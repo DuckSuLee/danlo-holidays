@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "ID",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Tahun Baru Masehi"
+    },
+    {
+      "date": "2027-01-05",
+      "name": "Isra Mikraj Nabi Muhammad"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Tahun Baru Imlek"
+    },
+    {
+      "date": "2027-03-08",
+      "name": "Hari Suci Nyepi"
+    },
+    {
+      "date": "2027-03-10",
+      "name": "Hari Raya Idul Fitri"
+    },
+    {
+      "date": "2027-03-11",
+      "name": "Hari kedua dari Hari Raya Idul Fitri"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Wafat Yesus Kristus"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Kebangkitan Yesus Kristus"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Hari Buruh Internasional"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Kenaikan Yesus Kristus"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Hari Raya Idul Adha"
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Hari Raya Waisak"
+    },
+    {
+      "date": "2027-06-01",
+      "name": "Hari Lahir Pancasila"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "Tahun Baru Islam"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Maulid Nabi Muhammad"
+    },
+    {
+      "date": "2027-08-17",
+      "name": "Hari Kemerdekaan Republik Indonesia"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Hari Raya Natal"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Isra Mikraj Nabi Muhammad"
+    }
+  ]
+}

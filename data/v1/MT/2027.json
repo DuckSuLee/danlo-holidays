@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MT",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "L-Ewwel tas-Sena"
+    },
+    {
+      "date": "2027-02-10",
+      "name": "Il-Festa tan-Nawfraġju ta' San Pawl"
+    },
+    {
+      "date": "2027-03-19",
+      "name": "Il-Festa ta' San Ġużepp"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Il-Ġimgħa l-Kbira"
+    },
+    {
+      "date": "2027-03-31",
+      "name": "Jum il-Ħelsien"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Jum il-Ħaddiem"
+    },
+    {
+      "date": "2027-06-07",
+      "name": "Sette Giugno"
+    },
+    {
+      "date": "2027-06-29",
+      "name": "Il-Festa ta' San Pietru u San Pawl"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Il-Festa ta' Santa Marija"
+    },
+    {
+      "date": "2027-09-08",
+      "name": "Jum il-Vitorja"
+    },
+    {
+      "date": "2027-09-21",
+      "name": "Jum l-Indipendenza"
+    },
+    {
+      "date": "2027-12-08",
+      "name": "Il-Festa tal-Immakulata Kunċizzjoni"
+    },
+    {
+      "date": "2027-12-13",
+      "name": "Jum ir-Repubblika"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Il-Milied"
+    }
+  ]
+}

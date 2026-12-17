@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MU",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Day after New Year's Day"
+    },
+    {
+      "date": "2027-01-22",
+      "name": "Thaipoosam Cavadee"
+    },
+    {
+      "date": "2027-02-01",
+      "name": "Abolition of Slavery"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Chinese Spring Festival"
+    },
+    {
+      "date": "2027-03-06",
+      "name": "Maha Shivaratree"
+    },
+    {
+      "date": "2027-03-10",
+      "name": "Eid-ul-Fitr (estimated)"
+    },
+    {
+      "date": "2027-03-12",
+      "name": "Independence and Republic Day"
+    },
+    {
+      "date": "2027-04-07",
+      "name": "Ougadi"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2027-09-04",
+      "name": "Ganesh Chaturthi"
+    },
+    {
+      "date": "2027-10-29",
+      "name": "Divali"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "2027-11-02",
+      "name": "Arrival of Indentured Labourers"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

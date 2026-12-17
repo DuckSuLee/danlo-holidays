@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "PE",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "Domingo de Resurrección"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2028-06-07",
+      "name": "Batalla de Arica y Día de la Bandera"
+    },
+    {
+      "date": "2028-06-29",
+      "name": "San Pedro y San Pablo"
+    },
+    {
+      "date": "2028-07-23",
+      "name": "Día de la Fuerza Aérea del Perú"
+    },
+    {
+      "date": "2028-07-28",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2028-07-29",
+      "name": "Día de la Gran Parada Militar"
+    },
+    {
+      "date": "2028-08-06",
+      "name": "Batalla de Junín"
+    },
+    {
+      "date": "2028-08-30",
+      "name": "Santa Rosa de Lima"
+    },
+    {
+      "date": "2028-10-08",
+      "name": "Combate de Angamos"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Todos Los Santos"
+    },
+    {
+      "date": "2028-12-08",
+      "name": "Inmaculada Concepción"
+    },
+    {
+      "date": "2028-12-09",
+      "name": "Batalla de Ayacucho"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Navidad del Señor"
+    }
+  ]
+}

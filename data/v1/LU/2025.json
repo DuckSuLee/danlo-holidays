@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "LU",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Neijoerschdag"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Ouschterméindeg"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Dag vun der Aarbecht"
+    },
+    {
+      "date": "2025-05-09",
+      "name": "Europadag"
+    },
+    {
+      "date": "2025-05-29",
+      "name": "Christi Himmelfaart"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Péngschtméindeg"
+    },
+    {
+      "date": "2025-06-23",
+      "name": "Nationalfeierdag"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Léiffrawëschdag"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "Allerhellgen"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Chrëschtdag"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Stiefesdag"
+    }
+  ]
+}

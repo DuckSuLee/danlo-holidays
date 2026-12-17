@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "HT",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Fête de l'Indépendance Nationale; Nouvel An"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Jour des Aïeux"
+    },
+    {
+      "date": "2027-02-07",
+      "name": "Carnaval"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "Lundi Gras"
+    },
+    {
+      "date": "2027-02-09",
+      "name": "Mardi Gras"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Vendredi Saint"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Pâques"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Fête de l'Agriculture et du Travail"
+    },
+    {
+      "date": "2027-05-18",
+      "name": "Fête du Drapeau et de l'Université"
+    },
+    {
+      "date": "2027-05-27",
+      "name": "Fête-Dieu"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Assomption de Marie"
+    },
+    {
+      "date": "2027-10-17",
+      "name": "Mort de Dessalines"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "La Toussaint"
+    },
+    {
+      "date": "2027-11-02",
+      "name": "Fête des Morts"
+    },
+    {
+      "date": "2027-11-18",
+      "name": "Commémoration de la Bataille de Vertières; Jour des Forces Armées"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Noël"
+    }
+  ]
+}

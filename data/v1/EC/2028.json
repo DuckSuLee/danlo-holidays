@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "EC",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Carnaval"
+    },
+    {
+      "date": "2028-02-29",
+      "name": "Carnaval"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2028-05-24",
+      "name": "Batalla de Pichincha"
+    },
+    {
+      "date": "2028-05-26",
+      "name": "Batalla de Pichincha (observado)"
+    },
+    {
+      "date": "2028-08-10",
+      "name": "Primer Grito de Independencia"
+    },
+    {
+      "date": "2028-08-11",
+      "name": "Primer Grito de Independencia (observado)"
+    },
+    {
+      "date": "2028-10-09",
+      "name": "Independencia de Guayaquil"
+    },
+    {
+      "date": "2028-11-02",
+      "name": "Día de Difuntos"
+    },
+    {
+      "date": "2028-11-03",
+      "name": "Independencia de Cuenca"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

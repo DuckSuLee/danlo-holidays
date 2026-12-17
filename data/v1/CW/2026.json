@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CW",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Aña Nobo"
+    },
+    {
+      "date": "2026-02-16",
+      "name": "Dialuna despues di Carnaval Grandi"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Bièrnèsantu"
+    },
+    {
+      "date": "2026-04-05",
+      "name": "Pasku di Resurekshon"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Di dos dia di Pasku di Resurekshon"
+    },
+    {
+      "date": "2026-04-27",
+      "name": "Dia di Rey"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Dia di Obrero"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "Dia di Asenshon"
+    },
+    {
+      "date": "2026-07-02",
+      "name": "Dia di Himno i Bandera"
+    },
+    {
+      "date": "2026-10-10",
+      "name": "Dia di Pais Kòrsou"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Pasku di Nasementu"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Di dos dia di Pasku di Nasementu"
+    }
+  ]
+}

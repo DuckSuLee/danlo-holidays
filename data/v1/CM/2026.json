@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CM",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2026-02-11",
+      "name": "Fête de la Jeunesse"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Aïd el-Fitr"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Vendredi saint"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Fête du Travail"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "Ascension"
+    },
+    {
+      "date": "2026-05-20",
+      "name": "Fête nationale"
+    },
+    {
+      "date": "2026-05-27",
+      "name": "Aïd al-Adha"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2026-08-25",
+      "name": "Naissance du Prophète Mouhammad (estimé)"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Noël"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TR",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Yılbaşı"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Ramazan Bayramı"
+    },
+    {
+      "date": "2028-02-27",
+      "name": "Ramazan Bayramı"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Ramazan Bayramı"
+    },
+    {
+      "date": "2028-04-23",
+      "name": "Ulusal Egemenlik ve Çocuk Bayramı"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Emek ve Dayanışma Günü"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Kurban Bayramı"
+    },
+    {
+      "date": "2028-05-06",
+      "name": "Kurban Bayramı"
+    },
+    {
+      "date": "2028-05-07",
+      "name": "Kurban Bayramı"
+    },
+    {
+      "date": "2028-05-08",
+      "name": "Kurban Bayramı"
+    },
+    {
+      "date": "2028-05-19",
+      "name": "Atatürk'ü Anma, Gençlik ve Spor Bayramı"
+    },
+    {
+      "date": "2028-07-15",
+      "name": "Demokrasi ve Millî Birlik Günü"
+    },
+    {
+      "date": "2028-08-30",
+      "name": "Zafer Bayramı"
+    },
+    {
+      "date": "2028-10-29",
+      "name": "Cumhuriyet Bayramı"
+    }
+  ]
+}

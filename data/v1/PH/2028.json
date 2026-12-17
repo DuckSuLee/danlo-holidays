@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "PH",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2028-01-26",
+      "name": "Chinese New Year"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Eid'l Fitr (estimated)"
+    },
+    {
+      "date": "2028-04-09",
+      "name": "Araw ng Kagitingan"
+    },
+    {
+      "date": "2028-04-13",
+      "name": "Maundy Thursday"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2028-04-15",
+      "name": "Black Saturday"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Labor Day"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Eid'l Adha (estimated)"
+    },
+    {
+      "date": "2028-06-12",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2028-08-21",
+      "name": "Ninoy Aquino Day"
+    },
+    {
+      "date": "2028-08-28",
+      "name": "National Heroes Day"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "2028-11-30",
+      "name": "Bonifacio Day"
+    },
+    {
+      "date": "2028-12-08",
+      "name": "Feast of the Immaculate Conception of Mary"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2028-12-30",
+      "name": "Rizal Day"
+    },
+    {
+      "date": "2028-12-31",
+      "name": "Last Day of the Year"
+    }
+  ]
+}

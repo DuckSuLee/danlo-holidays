@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CL",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "Sábado Santo"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Día Nacional del Trabajo"
+    },
+    {
+      "date": "2027-05-21",
+      "name": "Día de las Glorias Navales"
+    },
+    {
+      "date": "2027-06-21",
+      "name": "Día Nacional de los Pueblos Indígenas"
+    },
+    {
+      "date": "2027-06-28",
+      "name": "San Pedro y San Pablo"
+    },
+    {
+      "date": "2027-07-16",
+      "name": "Virgen del Carmen"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Asunción de la Virgen"
+    },
+    {
+      "date": "2027-09-17",
+      "name": "Fiestas Patrias"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2027-09-19",
+      "name": "Día de las Glorias del Ejército"
+    },
+    {
+      "date": "2027-10-11",
+      "name": "Día del Encuentro de dos Mundos"
+    },
+    {
+      "date": "2027-10-31",
+      "name": "Día Nacional de las Iglesias Evangélicas y Protestantes"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "Día de Todos los Santos"
+    },
+    {
+      "date": "2027-12-08",
+      "name": "La Inmaculada Concepción"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SR",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Nieuwjaarsdag"
+    },
+    {
+      "date": "2028-01-26",
+      "name": "Chinees Nieuwjaar"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Ied-Ul-Fitre (geschat)"
+    },
+    {
+      "date": "2028-03-11",
+      "name": "Holi-Phagwa"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Goede vrijdag"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Tweede paasdag"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Dag van de Arbeid"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Ied-Ul-Adha (geschat)"
+    },
+    {
+      "date": "2028-07-01",
+      "name": "Dag der Vrijheden"
+    },
+    {
+      "date": "2028-08-09",
+      "name": "Dag der Inheemsen"
+    },
+    {
+      "date": "2028-10-10",
+      "name": "Dag der Marrons"
+    },
+    {
+      "date": "2028-10-17",
+      "name": "Divali"
+    },
+    {
+      "date": "2028-11-25",
+      "name": "Onafhankelijkheidsdag"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Eerste kerstdag"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Tweede kerstdag"
+    }
+  ]
+}

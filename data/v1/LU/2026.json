@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "LU",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Neijoerschdag"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Ouschterméindeg"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Dag vun der Aarbecht"
+    },
+    {
+      "date": "2026-05-09",
+      "name": "Europadag"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "Christi Himmelfaart"
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Péngschtméindeg"
+    },
+    {
+      "date": "2026-06-23",
+      "name": "Nationalfeierdag"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Léiffrawëschdag"
+    },
+    {
+      "date": "2026-11-01",
+      "name": "Allerhellgen"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Chrëschtdag"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Stiefesdag"
+    }
+  ]
+}

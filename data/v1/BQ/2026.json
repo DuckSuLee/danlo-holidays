@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BQ",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Nieuwjaarsdag"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Goede vrijdag"
+    },
+    {
+      "date": "2026-04-05",
+      "name": "Eerste paasdag"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Tweede paasdag"
+    },
+    {
+      "date": "2026-04-27",
+      "name": "Koningsdag"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Dag van de Arbeid"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "Hemelvaartsdag"
+    },
+    {
+      "date": "2026-05-24",
+      "name": "Eerste pinksterdag"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Eerste kerstdag"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Tweede kerstdag"
+    }
+  ]
+}

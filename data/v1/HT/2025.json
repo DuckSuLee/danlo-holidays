@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "HT",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Fête de l'Indépendance Nationale; Nouvel An"
+    },
+    {
+      "date": "2025-01-02",
+      "name": "Jour des Aïeux"
+    },
+    {
+      "date": "2025-03-02",
+      "name": "Carnaval"
+    },
+    {
+      "date": "2025-03-03",
+      "name": "Lundi Gras"
+    },
+    {
+      "date": "2025-03-04",
+      "name": "Mardi Gras"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Vendredi Saint"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Pâques"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Fête de l'Agriculture et du Travail"
+    },
+    {
+      "date": "2025-05-18",
+      "name": "Fête du Drapeau et de l'Université"
+    },
+    {
+      "date": "2025-06-19",
+      "name": "Fête-Dieu"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Assomption de Marie"
+    },
+    {
+      "date": "2025-10-17",
+      "name": "Mort de Dessalines"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "La Toussaint"
+    },
+    {
+      "date": "2025-11-02",
+      "name": "Fête des Morts"
+    },
+    {
+      "date": "2025-11-18",
+      "name": "Commémoration de la Bataille de Vertières; Jour des Forces Armées"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Noël"
+    }
+  ]
+}

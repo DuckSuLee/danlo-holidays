@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AZ",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Yeni il bayramı"
+    },
+    {
+      "date": "2028-01-02",
+      "name": "Yeni il bayramı"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "Yeni il bayramı (müşahidə olunur)"
+    },
+    {
+      "date": "2028-01-04",
+      "name": "Yeni il bayramı (müşahidə olunur)"
+    },
+    {
+      "date": "2028-01-20",
+      "name": "Ümumxalq hüzn günü"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Ramazan bayrami (təxmini)"
+    },
+    {
+      "date": "2028-02-27",
+      "name": "Ramazan bayrami (təxmini)"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Ramazan bayrami (müşahidə olunur, təxmini)"
+    },
+    {
+      "date": "2028-02-29",
+      "name": "Ramazan bayrami (müşahidə olunur, təxmini)"
+    },
+    {
+      "date": "2028-03-08",
+      "name": "Qadınlar günü"
+    },
+    {
+      "date": "2028-03-20",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2028-03-21",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2028-03-22",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2028-03-23",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2028-03-24",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Qurban bayrami (təxmini)"
+    },
+    {
+      "date": "2028-05-06",
+      "name": "Qurban bayrami (təxmini)"
+    },
+    {
+      "date": "2028-05-08",
+      "name": "Qurban bayrami (müşahidə olunur, təxmini)"
+    },
+    {
+      "date": "2028-05-09",
+      "name": "Faşizm üzərində qələbə günü"
+    },
+    {
+      "date": "2028-05-28",
+      "name": "Müstəqillik Günü"
+    },
+    {
+      "date": "2028-05-29",
+      "name": "Müstəqillik Günü (müşahidə olunur)"
+    },
+    {
+      "date": "2028-06-15",
+      "name": "Azərbaycan xalqının milli qurtuluş günü"
+    },
+    {
+      "date": "2028-06-26",
+      "name": "Azərbaycan Respublikasının Silahlı Qüvvələri günü"
+    },
+    {
+      "date": "2028-11-08",
+      "name": "Zəfər Günü"
+    },
+    {
+      "date": "2028-11-09",
+      "name": "Azərbaycan Respublikasının Dövlət bayrağı günü"
+    },
+    {
+      "date": "2028-12-31",
+      "name": "Dünya azərbaycanlılarının həmrəyliyi günü"
+    }
+  ]
+}

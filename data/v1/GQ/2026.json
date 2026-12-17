@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GQ",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2026-03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "2026-04-02",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "2026-06-04",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "2026-06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "2026-08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "2026-08-17",
+      "name": "Día de la Constitución (observado)"
+    },
+    {
+      "date": "2026-10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Día de Navidad"
+    }
+  ]
+}

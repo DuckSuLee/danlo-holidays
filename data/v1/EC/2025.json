@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "EC",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2025-03-03",
+      "name": "Carnaval"
+    },
+    {
+      "date": "2025-03-04",
+      "name": "Carnaval"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2025-05-02",
+      "name": "Día del Trabajo (observado)"
+    },
+    {
+      "date": "2025-05-23",
+      "name": "Batalla de Pichincha (observado)"
+    },
+    {
+      "date": "2025-05-24",
+      "name": "Batalla de Pichincha"
+    },
+    {
+      "date": "2025-08-10",
+      "name": "Primer Grito de Independencia"
+    },
+    {
+      "date": "2025-08-11",
+      "name": "Primer Grito de Independencia (observado)"
+    },
+    {
+      "date": "2025-10-09",
+      "name": "Independencia de Guayaquil"
+    },
+    {
+      "date": "2025-10-10",
+      "name": "Independencia de Guayaquil (observado)"
+    },
+    {
+      "date": "2025-11-02",
+      "name": "Día de Difuntos"
+    },
+    {
+      "date": "2025-11-03",
+      "name": "Independencia de Cuenca"
+    },
+    {
+      "date": "2025-11-04",
+      "name": "Día de Difuntos (observado)"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

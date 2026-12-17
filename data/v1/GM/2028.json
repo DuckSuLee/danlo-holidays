@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GM",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "2028-02-18",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2028-02-23",
+      "name": "Lialat-Ul-Qadr (estimated)"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Koriteh (estimated)"
+    },
+    {
+      "date": "2028-02-27",
+      "name": "Koriteh (estimated)"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Koriteh (observed, estimated)"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Tobaski (estimated)"
+    },
+    {
+      "date": "2028-05-06",
+      "name": "Tobaski (estimated)"
+    },
+    {
+      "date": "2028-05-08",
+      "name": "Tobaski (observed, estimated)"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Africa Liberation Day"
+    },
+    {
+      "date": "2028-06-03",
+      "name": "Yawmul Ashura (estimated)"
+    },
+    {
+      "date": "2028-06-05",
+      "name": "Yawmul Ashura (observed, estimated)"
+    },
+    {
+      "date": "2028-07-22",
+      "name": "July 22 Revolution Day"
+    },
+    {
+      "date": "2028-07-24",
+      "name": "July 22 Revolution Day (observed)"
+    },
+    {
+      "date": "2028-08-03",
+      "name": "Mawlid Nabi (estimated)"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Feast of the Assumption"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Boxing Day"
+    }
+  ]
+}

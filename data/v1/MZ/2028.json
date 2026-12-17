@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MZ",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Dia da Fraternidade universal"
+    },
+    {
+      "date": "2028-02-03",
+      "name": "Dia dos Heróis Moçambicanos"
+    },
+    {
+      "date": "2028-04-07",
+      "name": "Dia da Mulher Moçambicana"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Dia Internacional dos Trabalhadores"
+    },
+    {
+      "date": "2028-06-25",
+      "name": "Dia da Independência Nacional"
+    },
+    {
+      "date": "2028-06-26",
+      "name": "Dia da Independência Nacional (ponte)"
+    },
+    {
+      "date": "2028-09-07",
+      "name": "Dia da Vitória"
+    },
+    {
+      "date": "2028-09-25",
+      "name": "Dia das Forças Armadas de Libertação Nacional"
+    },
+    {
+      "date": "2028-10-04",
+      "name": "Dia da Paz e Reconciliação"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Dia da Família"
+    }
+  ]
+}

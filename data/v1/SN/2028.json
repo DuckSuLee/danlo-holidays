@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SN",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Journée de la Korité (estimé)"
+    },
+    {
+      "date": "2028-04-04",
+      "name": "Fête de l'Indépendance"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Fête du Travail"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Journée de la Tabaski (estimé)"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Jeudi de l'Ascension"
+    },
+    {
+      "date": "2028-06-03",
+      "name": "Tamxarit (estimé)"
+    },
+    {
+      "date": "2028-06-05",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "2028-07-11",
+      "name": "Grand Magal de Touba (estimé)"
+    },
+    {
+      "date": "2028-08-03",
+      "name": "Journée du Maouloud (estimé)"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Noël"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "LT",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Naujųjų metų diena"
+    },
+    {
+      "date": "2028-02-16",
+      "name": "Lietuvos valstybės atkūrimo diena"
+    },
+    {
+      "date": "2028-03-11",
+      "name": "Lietuvos nepriklausomybės atkūrimo diena"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "Šv. Velykos"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Antroji šv. Velykų diena"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Tarptautinė darbo diena"
+    },
+    {
+      "date": "2028-05-07",
+      "name": "Motinos diena"
+    },
+    {
+      "date": "2028-06-04",
+      "name": "Tėvo diena"
+    },
+    {
+      "date": "2028-06-24",
+      "name": "Rasos ir Joninių diena"
+    },
+    {
+      "date": "2028-07-06",
+      "name": "Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) ir Tautiškos giesmės diena"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Žolinė (Švč. Mergelės Marijos ėmimo į dangų diena)"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Visų Šventųjų diena"
+    },
+    {
+      "date": "2028-11-02",
+      "name": "Mirusiųjų atminimo (Vėlinių) diena"
+    },
+    {
+      "date": "2028-12-24",
+      "name": "Kūčių diena"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Šv. Kalėdų pirma diena"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Šv. Kalėdų antra diena"
+    }
+  ]
+}

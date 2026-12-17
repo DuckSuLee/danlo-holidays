@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GY",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2027-02-23",
+      "name": "Republic Day"
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Phagwah"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2027-05-05",
+      "name": "Arrival Day"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Eid-Ul-Azha (estimated)"
+    },
+    {
+      "date": "2027-05-26",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2027-07-05",
+      "name": "CARICOM Day"
+    },
+    {
+      "date": "2027-08-01",
+      "name": "Emancipation Day"
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Youman Nabi (estimated)"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Youman Nabi (observed, estimated)"
+    },
+    {
+      "date": "2027-10-29",
+      "name": "Deepavali"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Day After Christmas"
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Christmas Day (observed)"
+    },
+    {
+      "date": "2027-12-28",
+      "name": "Day After Christmas (observed)"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MZ",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Dia da Fraternidade universal"
+    },
+    {
+      "date": "2026-02-03",
+      "name": "Dia dos Heróis Moçambicanos"
+    },
+    {
+      "date": "2026-04-07",
+      "name": "Dia da Mulher Moçambicana"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Dia Internacional dos Trabalhadores"
+    },
+    {
+      "date": "2026-06-25",
+      "name": "Dia da Independência Nacional"
+    },
+    {
+      "date": "2026-09-07",
+      "name": "Dia da Vitória"
+    },
+    {
+      "date": "2026-09-25",
+      "name": "Dia das Forças Armadas de Libertação Nacional"
+    },
+    {
+      "date": "2026-10-04",
+      "name": "Dia da Paz e Reconciliação"
+    },
+    {
+      "date": "2026-10-05",
+      "name": "Dia da Paz e Reconciliação (ponte)"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Dia da Família"
+    }
+  ]
+}

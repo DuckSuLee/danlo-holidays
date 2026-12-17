@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MC",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Le jour de l'An"
+    },
+    {
+      "date": "2027-01-27",
+      "name": "Le jour de la Sainte-Dévote"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Le Lundi de Pâques"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Le jour de la Fête du Travail"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Le jour de l'Ascension"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Le Lundi de Pentecôte"
+    },
+    {
+      "date": "2027-05-27",
+      "name": "Le jour de la Fête Dieu"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Le jour de l'Assomption"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Le jour de l'Assomption (reporté)"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "Le jour de la Toussaint"
+    },
+    {
+      "date": "2027-11-19",
+      "name": "Le jour de la Fête de S.A.S. le Prince Souverain"
+    },
+    {
+      "date": "2027-12-08",
+      "name": "Le jour de l'Immaculée Conception"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Le jour de Noël"
+    }
+  ]
+}

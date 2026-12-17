@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "RW",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Ubunani"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Umunsi ukurikira Ubunani"
+    },
+    {
+      "date": "2027-01-04",
+      "name": "Umunsi ukurikira Ubunani (yizihijwe)"
+    },
+    {
+      "date": "2027-02-01",
+      "name": "Umunsi w'Intwari"
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Eid El Fitr (yagereranijwe)"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Umunsi wa Gatanu Mutagatifu"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Ku wa mbere wa Pasika"
+    },
+    {
+      "date": "2027-04-07",
+      "name": "Umunsi wo Kwibuka Jenoside yakorewe Abatutsi mu 1994"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Umunsi Mukuru w'Umurimo"
+    },
+    {
+      "date": "2027-05-03",
+      "name": "Umunsi Mukuru w'Umurimo (yizihijwe)"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Eid al-Adha (yagereranijwe)"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Eid al-Adha (yizihijwe, yagereranijwe)"
+    },
+    {
+      "date": "2027-07-01",
+      "name": "Umunsi w'Ubwigenge"
+    },
+    {
+      "date": "2027-07-04",
+      "name": "Umunsi wo Kwibohora"
+    },
+    {
+      "date": "2027-07-05",
+      "name": "Umunsi wo Kwibohora (yizihijwe)"
+    },
+    {
+      "date": "2027-08-06",
+      "name": "Umunsi w'Umuganura"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Ijyanwa mu Ijuru rya Bikiramariya"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Ijyanwa mu Ijuru rya Bikiramariya (yizihijwe)"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Noheli"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Umunsi ukurikira Noheli"
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Noheli (yizihijwe)"
+    }
+  ]
+}

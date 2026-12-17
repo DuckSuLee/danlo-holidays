@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CW",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Aña Nobo"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Dialuna despues di Carnaval Grandi"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Bièrnèsantu"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "Pasku di Resurekshon"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Di dos dia di Pasku di Resurekshon"
+    },
+    {
+      "date": "2028-04-27",
+      "name": "Dia di Rey"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Dia di Obrero"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Dia di Asenshon"
+    },
+    {
+      "date": "2028-07-02",
+      "name": "Dia di Himno i Bandera"
+    },
+    {
+      "date": "2028-10-10",
+      "name": "Dia di Pais Kòrsou"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Pasku di Nasementu"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Di dos dia di Pasku di Nasementu"
+    }
+  ]
+}

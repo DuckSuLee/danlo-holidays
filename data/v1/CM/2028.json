@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CM",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2028-02-11",
+      "name": "Fête de la Jeunesse"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Aïd el-Fitr (estimé)"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Vendredi saint"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Fête du Travail"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Aïd al-Adha (estimé)"
+    },
+    {
+      "date": "2028-05-20",
+      "name": "Fête nationale"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Ascension"
+    },
+    {
+      "date": "2028-08-03",
+      "name": "Naissance du Prophète Mouhammad (estimé)"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Noël"
+    }
+  ]
+}

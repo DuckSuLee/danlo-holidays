@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "LV",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Jaungada diena"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Lielā Piektdiena"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Pirmās Lieldienas"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Otrās Lieldienas"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Darba svētki; Latvijas Republikas Satversmes sapulces sasaukšanas diena"
+    },
+    {
+      "date": "2025-05-02",
+      "name": "Brīvdiena (pārcelta no 10.05.2025)"
+    },
+    {
+      "date": "2025-05-04",
+      "name": "Latvijas Republikas Neatkarības atjaunošanas diena"
+    },
+    {
+      "date": "2025-05-05",
+      "name": "Latvijas Republikas Neatkarības atjaunošanas diena (brīvdiena)"
+    },
+    {
+      "date": "2025-05-11",
+      "name": "Mātes diena"
+    },
+    {
+      "date": "2025-06-08",
+      "name": "Vasarsvētki"
+    },
+    {
+      "date": "2025-06-23",
+      "name": "Līgo diena"
+    },
+    {
+      "date": "2025-06-24",
+      "name": "Jāņu diena"
+    },
+    {
+      "date": "2025-11-17",
+      "name": "Brīvdiena (pārcelta no 08.11.2025)"
+    },
+    {
+      "date": "2025-11-18",
+      "name": "Latvijas Republikas Proklamēšanas diena"
+    },
+    {
+      "date": "2025-12-24",
+      "name": "Ziemassvētku vakars"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Pirmie Ziemassvētki"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Otrie Ziemassvētki"
+    },
+    {
+      "date": "2025-12-31",
+      "name": "Vecgada diena"
+    }
+  ]
+}

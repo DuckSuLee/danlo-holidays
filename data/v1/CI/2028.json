@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CI",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "1er janvier"
+    },
+    {
+      "date": "2028-02-23",
+      "name": "Lendemain de la Nuit du Destin"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Fête de fin du Ramadan"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Fête de la Tabaski"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "2028-06-05",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "2028-08-03",
+      "name": "Lendemain de l'Anniversaire de la Naissance du Prophète Mahomet"
+    },
+    {
+      "date": "2028-08-07",
+      "name": "Fête Nationale"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Fête de l'Assomption"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Fête de la Toussaint"
+    },
+    {
+      "date": "2028-11-15",
+      "name": "Journée Nationale de la Paix"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Fête de Noël"
+    }
+  ]
+}

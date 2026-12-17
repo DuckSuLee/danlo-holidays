@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MY",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-26",
+      "name": "Tahun Baharu Cina (anggaran)"
+    },
+    {
+      "date": "2028-01-27",
+      "name": "Tahun Baharu Cina (Hari Kedua) (anggaran)"
+    },
+    {
+      "date": "2028-02-27",
+      "name": "Hari Raya Puasa (anggaran)"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Hari Raya Puasa (Hari Kedua) (anggaran)"
+    },
+    {
+      "date": "2028-02-29",
+      "name": "Cuti Hari Raya Puasa (anggaran)"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Hari Pekerja"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Hari Raya Qurban (anggaran)"
+    },
+    {
+      "date": "2028-05-09",
+      "name": "Hari Wesak (anggaran)"
+    },
+    {
+      "date": "2028-05-26",
+      "name": "Awal Muharam (anggaran)"
+    },
+    {
+      "date": "2028-06-05",
+      "name": "Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong"
+    },
+    {
+      "date": "2028-08-04",
+      "name": "Hari Keputeraan Nabi Muhammad S.A.W. (anggaran)"
+    },
+    {
+      "date": "2028-08-31",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "2028-09-16",
+      "name": "Hari Malaysia"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Hari Krismas"
+    }
+  ]
+}

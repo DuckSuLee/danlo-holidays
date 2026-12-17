@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CI",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "1er janvier"
+    },
+    {
+      "date": "2026-03-16",
+      "name": "Lendemain de la Nuit du Destin"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Fête de fin du Ramadan"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "2026-05-27",
+      "name": "Fête de la Tabaski"
+    },
+    {
+      "date": "2026-08-07",
+      "name": "Fête Nationale"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Fête de l'Assomption"
+    },
+    {
+      "date": "2026-08-25",
+      "name": "Lendemain de l'Anniversaire de la Naissance du Prophète Mahomet"
+    },
+    {
+      "date": "2026-11-01",
+      "name": "Fête de la Toussaint"
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Journée Nationale de la Paix"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Fête de Noël"
+    }
+  ]
+}

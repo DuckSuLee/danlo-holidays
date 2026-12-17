@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "NE",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Jour de l'An"
+    },
+    {
+      "date": "2026-03-16",
+      "name": "Laylat al-Qadr (estimé)"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Korité (estimé)"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2026-04-24",
+      "name": "Fête nationale de la Concorde"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Journée internationale du travail"
+    },
+    {
+      "date": "2026-05-27",
+      "name": "Tabaski (estimé)"
+    },
+    {
+      "date": "2026-05-28",
+      "name": "Lendemain de la Tabaski (estimé)"
+    },
+    {
+      "date": "2026-06-16",
+      "name": "Jour de l'An musulman (estimé)"
+    },
+    {
+      "date": "2026-07-26",
+      "name": "Anniversaire du coup d'État du CNSP"
+    },
+    {
+      "date": "2026-07-27",
+      "name": "Anniversaire du coup d'État du CNSP (observé)"
+    },
+    {
+      "date": "2026-08-03",
+      "name": "L'anniversaire de la proclamation de l'indépendance"
+    },
+    {
+      "date": "2026-08-25",
+      "name": "Mouloud (estimé)"
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Fête nationale"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Noël"
+    }
+  ]
+}

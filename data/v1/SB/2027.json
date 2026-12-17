@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SB",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "2027-06-18",
+      "name": "King's Birthday"
+    },
+    {
+      "date": "2027-07-07",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "National Day of Thanksgiving"
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Christmas Day (observed)"
+    },
+    {
+      "date": "2027-12-28",
+      "name": "National Day of Thanksgiving (observed)"
+    },
+    {
+      "date": "2027-12-31",
+      "name": "New Year's Day (observed)"
+    }
+  ]
+}

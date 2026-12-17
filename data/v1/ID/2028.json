@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "ID",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Tahun Baru Masehi"
+    },
+    {
+      "date": "2028-01-26",
+      "name": "Tahun Baru Imlek (perkiraan)"
+    },
+    {
+      "date": "2028-02-27",
+      "name": "Hari Raya Idul Fitri (perkiraan)"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Hari kedua dari Hari Raya Idul Fitri (perkiraan)"
+    },
+    {
+      "date": "2028-03-26",
+      "name": "Hari Suci Nyepi"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Wafat Yesus Kristus"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "Kebangkitan Yesus Kristus"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Hari Buruh Internasional"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Hari Raya Idul Adha (perkiraan)"
+    },
+    {
+      "date": "2028-05-09",
+      "name": "Hari Raya Waisak (perkiraan)"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Kenaikan Yesus Kristus"
+    },
+    {
+      "date": "2028-05-26",
+      "name": "Tahun Baru Islam (perkiraan)"
+    },
+    {
+      "date": "2028-06-01",
+      "name": "Hari Lahir Pancasila"
+    },
+    {
+      "date": "2028-08-04",
+      "name": "Maulid Nabi Muhammad (perkiraan)"
+    },
+    {
+      "date": "2028-08-17",
+      "name": "Hari Kemerdekaan Republik Indonesia"
+    },
+    {
+      "date": "2028-12-14",
+      "name": "Isra Mikraj Nabi Muhammad (perkiraan)"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Hari Raya Natal"
+    }
+  ]
+}

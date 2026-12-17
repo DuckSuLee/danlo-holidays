@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TV",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Tausaga Fou"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "Tausaga Fou (fakamatakuga)"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Aso toe tu"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Toe Tu aso gafua"
+    },
+    {
+      "date": "2028-05-15",
+      "name": "Te Aso o te Tala Lei"
+    },
+    {
+      "date": "2028-06-10",
+      "name": "Asofanau Tupu"
+    },
+    {
+      "date": "2028-08-07",
+      "name": "Aso tupulaga"
+    },
+    {
+      "date": "2028-10-01",
+      "name": "Tutokotasi"
+    },
+    {
+      "date": "2028-10-02",
+      "name": "Tutokotasi"
+    },
+    {
+      "date": "2028-10-03",
+      "name": "Tutokotasi (fakamatakuga)"
+    },
+    {
+      "date": "2028-10-09",
+      "name": "Aso Tamaliki"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Kilisimasi"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Aso Faipele"
+    }
+  ]
+}

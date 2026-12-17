@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "VN",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Tết Dương lịch"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "Tết Dương lịch (nghỉ bù)"
+    },
+    {
+      "date": "2028-01-24",
+      "name": "29 Tết"
+    },
+    {
+      "date": "2028-01-25",
+      "name": "Giao thừa Tết Nguyên Đán"
+    },
+    {
+      "date": "2028-01-26",
+      "name": "Tết Nguyên Đán"
+    },
+    {
+      "date": "2028-01-27",
+      "name": "Mùng hai Tết Nguyên Đán"
+    },
+    {
+      "date": "2028-01-28",
+      "name": "Mùng ba Tết Nguyên Đán"
+    },
+    {
+      "date": "2028-01-29",
+      "name": "Mùng bốn Tết Nguyên Đán"
+    },
+    {
+      "date": "2028-04-04",
+      "name": "Ngày Giỗ Tổ Hùng Vương"
+    },
+    {
+      "date": "2028-04-30",
+      "name": "Ngày Chiến thắng"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Ngày Quốc tế Lao động"
+    },
+    {
+      "date": "2028-05-02",
+      "name": "Ngày Chiến thắng (nghỉ bù)"
+    },
+    {
+      "date": "2028-09-01",
+      "name": "Quốc khánh"
+    },
+    {
+      "date": "2028-09-02",
+      "name": "Quốc khánh"
+    },
+    {
+      "date": "2028-09-04",
+      "name": "Quốc khánh (nghỉ bù)"
+    },
+    {
+      "date": "2028-11-24",
+      "name": "Ngày Văn hóa Việt Nam"
+    }
+  ]
+}

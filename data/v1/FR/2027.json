@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "FR",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Fête du Travail"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Ascension"
+    },
+    {
+      "date": "2027-05-08",
+      "name": "Fête de la Victoire"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "2027-07-14",
+      "name": "Fête nationale"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "2027-11-11",
+      "name": "Armistice"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Noël"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AL",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Festat e Vitit të Ri"
+    },
+    {
+      "date": "2028-01-02",
+      "name": "Festat e Vitit të Ri"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "Festat e Vitit të Ri (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2028-01-04",
+      "name": "Festat e Vitit të Ri (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Dita e Bajramit të Madh (e vlerësuar)"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Dita e Bajramit të Madh (ditë pushimi e shtyrë, e vlerësuar)"
+    },
+    {
+      "date": "2028-03-14",
+      "name": "Dita e Verës"
+    },
+    {
+      "date": "2028-03-22",
+      "name": "Dita e Nevruzit"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "E diela e Pashkëve Katolike; E diela e Pashkëve Ortodokse"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "E diela e Pashkëve Katolike (ditë pushimi e shtyrë); E diela e Pashkëve Ortodokse (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Dita Ndërkombëtare e Punëtorëve"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Dita e Kurban Bajramit (e vlerësuar)"
+    },
+    {
+      "date": "2028-09-05",
+      "name": "Dita e Shenjtërimit të Shenjt Terezës"
+    },
+    {
+      "date": "2028-11-22",
+      "name": "Dita e Alfabetit"
+    },
+    {
+      "date": "2028-11-28",
+      "name": "Dita Flamurit dhe e Pavarësisë"
+    },
+    {
+      "date": "2028-11-29",
+      "name": "Dita e Çlirimit"
+    },
+    {
+      "date": "2028-12-08",
+      "name": "Dita Kombëtare e Rinisë"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Krishtlindjet"
+    }
+  ]
+}

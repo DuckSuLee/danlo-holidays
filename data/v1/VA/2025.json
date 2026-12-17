@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "VA",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Solennità di Maria Santissima Madre di Dio"
+    },
+    {
+      "date": "2025-01-06",
+      "name": "Epifania del Signore"
+    },
+    {
+      "date": "2025-02-11",
+      "name": "Anniversario della istituzione dello Stato della Città del Vaticano"
+    },
+    {
+      "date": "2025-03-13",
+      "name": "Anniversario dell'Elezione del Santo Padre"
+    },
+    {
+      "date": "2025-03-19",
+      "name": "San Giuseppe"
+    },
+    {
+      "date": "2025-04-17",
+      "name": "Giovedì Santo"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Venerdì Santo"
+    },
+    {
+      "date": "2025-04-19",
+      "name": "Sabato Santo"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Pasqua di Resurrezione"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Lunedì dell'Angelo"
+    },
+    {
+      "date": "2025-04-22",
+      "name": "Martedì in Albis"
+    },
+    {
+      "date": "2025-04-23",
+      "name": "Onomastico del Santo Padre"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "San Giuseppe Artigiano"
+    },
+    {
+      "date": "2025-05-29",
+      "name": "Ascensione del Signore"
+    },
+    {
+      "date": "2025-06-08",
+      "name": "Solennità della Pentecoste"
+    },
+    {
+      "date": "2025-06-15",
+      "name": "Solennità della Santissima Trinità"
+    },
+    {
+      "date": "2025-06-19",
+      "name": "Corpus Domini"
+    },
+    {
+      "date": "2025-06-29",
+      "name": "Santi Pietro e Paolo"
+    },
+    {
+      "date": "2025-08-14",
+      "name": "Vigilia dell'Assunzione di Maria Santissima"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Assunzione di Maria Santissima"
+    },
+    {
+      "date": "2025-08-16",
+      "name": "Giorno Successivo all'Assunzione di Maria Santissima"
+    },
+    {
+      "date": "2025-09-17",
+      "name": "Onomastico del Santo Padre"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "Tutti i Santi"
+    },
+    {
+      "date": "2025-11-02",
+      "name": "Tutti i Fedeli Defunti"
+    },
+    {
+      "date": "2025-12-08",
+      "name": "Immacolata Concezione"
+    },
+    {
+      "date": "2025-12-24",
+      "name": "Vigilia di Natale"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Natale"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Santo Stefano"
+    },
+    {
+      "date": "2025-12-27",
+      "name": "San Giovanni"
+    },
+    {
+      "date": "2025-12-31",
+      "name": "Ultimo giorno dell'anno"
+    }
+  ]
+}

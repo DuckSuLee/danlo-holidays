@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CZ",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Den obnovy samostatného českého státu; Nový rok"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Velký pátek"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Velikonoční pondělí"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Svátek práce"
+    },
+    {
+      "date": "2025-05-08",
+      "name": "Den vítězství"
+    },
+    {
+      "date": "2025-07-05",
+      "name": "Den slovanských věrozvěstů Cyrila a Metoděje"
+    },
+    {
+      "date": "2025-07-06",
+      "name": "Den upálení mistra Jana Husa"
+    },
+    {
+      "date": "2025-09-28",
+      "name": "Den české státnosti"
+    },
+    {
+      "date": "2025-10-28",
+      "name": "Den vzniku samostatného československého státu"
+    },
+    {
+      "date": "2025-11-17",
+      "name": "Den boje za svobodu a demokracii a Mezinárodní den studentstva"
+    },
+    {
+      "date": "2025-12-24",
+      "name": "Štědrý den"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "1. svátek vánoční"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "2. svátek vánoční"
+    }
+  ]
+}

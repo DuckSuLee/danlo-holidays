@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GT",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2025-04-17",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2025-04-19",
+      "name": "Sábado Santo"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2025-06-30",
+      "name": "Día del Ejército"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Día de la Asunción"
+    },
+    {
+      "date": "2025-09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2025-10-20",
+      "name": "Día de la Revolución"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "Día de Todos los Santos"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Día de Navidad"
+    }
+  ]
+}

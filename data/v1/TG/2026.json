@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TG",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2026-02-18",
+      "name": "Ramadan (estimé)"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "l'Aïd El-Fitr (estimé)"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2026-04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "2026-05-27",
+      "name": "Tabaski (estimé)"
+    },
+    {
+      "date": "2026-06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2026-11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Noël"
+    }
+  ]
+}

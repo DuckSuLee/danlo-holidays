@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "DJ",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Nouvel an"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Eid al-Fitr (estimé)"
+    },
+    {
+      "date": "2028-02-27",
+      "name": "Eid al-Fitr deuxième jour (estimé)"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "2028-05-04",
+      "name": "Arafat (estimé)"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Eid al-Adha (estimé)"
+    },
+    {
+      "date": "2028-05-06",
+      "name": "Eid al-Adha deuxième jour (estimé)"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Nouvel an musulman (estimé)"
+    },
+    {
+      "date": "2028-06-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "2028-06-28",
+      "name": "Fête de l'indépendance deuxième jour"
+    },
+    {
+      "date": "2028-08-03",
+      "name": "Anniversaire du prophète Muhammad (estimé)"
+    },
+    {
+      "date": "2028-12-14",
+      "name": "Al Isra et Al Mirague (estimé)"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Noël"
+    }
+  ]
+}

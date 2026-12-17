@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CF",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2025-03-29",
+      "name": "Journée Barthélemy Boganda"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "Aïd al-Fitr"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Fête du Travail"
+    },
+    {
+      "date": "2025-05-29",
+      "name": "Ascension"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Aïd al-Adha"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "2025-06-30",
+      "name": "Journée de prière générale"
+    },
+    {
+      "date": "2025-08-13",
+      "name": "Jour de l'indépendance"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "2025-12-01",
+      "name": "Fête nationale"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Jour de Noël"
+    }
+  ]
+}

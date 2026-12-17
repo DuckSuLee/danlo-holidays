@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "EE",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "uusaasta"
+    },
+    {
+      "date": "2028-02-24",
+      "name": "iseseisvuspäev"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "suur reede"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "ülestõusmispühade 1. püha"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "kevadpüha"
+    },
+    {
+      "date": "2028-06-04",
+      "name": "nelipühade 1. püha"
+    },
+    {
+      "date": "2028-06-23",
+      "name": "võidupüha"
+    },
+    {
+      "date": "2028-06-24",
+      "name": "jaanipäev"
+    },
+    {
+      "date": "2028-08-20",
+      "name": "taasiseseisvumispäev"
+    },
+    {
+      "date": "2028-12-24",
+      "name": "jõululaupäev"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "esimene jõulupüha"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "teine jõulupüha"
+    }
+  ]
+}

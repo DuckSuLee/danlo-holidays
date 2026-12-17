@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GL",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Ukiortaaq"
+    },
+    {
+      "date": "2028-04-13",
+      "name": "Sisamanngortoq illernartoq"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Tallimanngorneq tannaartoq"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "Poorskip ullua"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Poorskip-aappaa"
+    },
+    {
+      "date": "2028-05-12",
+      "name": "Ulloq qinuffiusoq"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Qilaliarfik"
+    },
+    {
+      "date": "2028-06-04",
+      "name": "Piinsip ullua"
+    },
+    {
+      "date": "2028-06-05",
+      "name": "Piinsip-aappaa"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Juullip ullua"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Juullip-aappaa"
+    }
+  ]
+}

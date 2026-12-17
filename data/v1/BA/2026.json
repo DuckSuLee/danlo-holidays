@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BA",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Nova godina"
+    },
+    {
+      "date": "2026-01-02",
+      "name": "Nova godina"
+    },
+    {
+      "date": "2026-01-07",
+      "name": "Božić (Pravoslavni)"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Ramazanski Bajram (procijenjeno)"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Uskrsni ponedjeljak (Katolički)"
+    },
+    {
+      "date": "2026-04-10",
+      "name": "Veliki petak (Pravoslavni)"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Međunarodni praznik rada"
+    },
+    {
+      "date": "2026-05-02",
+      "name": "Međunarodni praznik rada"
+    },
+    {
+      "date": "2026-05-27",
+      "name": "Kurban Bajram (procijenjeno)"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Božić (Katolički)"
+    }
+  ]
+}

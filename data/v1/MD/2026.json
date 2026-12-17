@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MD",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "2026-01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "2026-01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "2026-03-08",
+      "name": "Ziua internațională a femeii"
+    },
+    {
+      "date": "2026-04-12",
+      "name": "Paștele"
+    },
+    {
+      "date": "2026-04-13",
+      "name": "Paștele"
+    },
+    {
+      "date": "2026-04-20",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Ziua internațională a solidarității oamenilor muncii"
+    },
+    {
+      "date": "2026-05-09",
+      "name": "Ziua Europei; Ziua Victoriei și a comemorării eroilor căzuți pentru Independența Patriei"
+    },
+    {
+      "date": "2026-06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "2026-08-27",
+      "name": "Ziua independenței Republicii Moldova"
+    },
+    {
+      "date": "2026-08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ]
+}

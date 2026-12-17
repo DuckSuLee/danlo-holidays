@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "PL",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Nowy Rok"
+    },
+    {
+      "date": "2025-01-06",
+      "name": "Święto Trzech Króli"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Niedziela Wielkanocna"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Poniedziałek Wielkanocny"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Święto Państwowe"
+    },
+    {
+      "date": "2025-05-03",
+      "name": "Święto Narodowe Trzeciego Maja"
+    },
+    {
+      "date": "2025-06-08",
+      "name": "Zielone Świątki"
+    },
+    {
+      "date": "2025-06-19",
+      "name": "Dzień Bożego Ciała"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Wniebowzięcie Najświętszej Marii Panny"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "Uroczystość Wszystkich Świętych"
+    },
+    {
+      "date": "2025-11-11",
+      "name": "Narodowe Święto Niepodległości"
+    },
+    {
+      "date": "2025-12-24",
+      "name": "Wigilia Bożego Narodzenia"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Boże Narodzenie (pierwszy dzień)"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Boże Narodzenie (drugi dzień)"
+    }
+  ]
+}

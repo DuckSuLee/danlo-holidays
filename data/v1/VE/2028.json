@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "VE",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "2028-02-29",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "2028-04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2028-04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "2028-05-15",
+      "name": "Día de la Familia"
+    },
+    {
+      "date": "2028-06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "2028-07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2028-07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "2028-10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "2028-12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "2028-12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ]
+}

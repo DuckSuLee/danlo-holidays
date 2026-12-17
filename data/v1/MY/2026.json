@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MY",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-02-17",
+      "name": "Tahun Baharu Cina"
+    },
+    {
+      "date": "2026-02-18",
+      "name": "Tahun Baharu Cina (Hari Kedua)"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Hari Raya Puasa (pergantian hari)"
+    },
+    {
+      "date": "2026-03-21",
+      "name": "Hari Raya Puasa"
+    },
+    {
+      "date": "2026-03-22",
+      "name": "Hari Raya Puasa (Hari Kedua)"
+    },
+    {
+      "date": "2026-03-23",
+      "name": "Cuti Hari Raya Puasa (Hari Kedua)"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Hari Pekerja"
+    },
+    {
+      "date": "2026-05-27",
+      "name": "Hari Raya Qurban"
+    },
+    {
+      "date": "2026-05-31",
+      "name": "Hari Wesak"
+    },
+    {
+      "date": "2026-06-01",
+      "name": "Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong"
+    },
+    {
+      "date": "2026-06-02",
+      "name": "Cuti Hari Wesak"
+    },
+    {
+      "date": "2026-06-17",
+      "name": "Awal Muharam"
+    },
+    {
+      "date": "2026-08-25",
+      "name": "Hari Keputeraan Nabi Muhammad S.A.W."
+    },
+    {
+      "date": "2026-08-31",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "2026-09-16",
+      "name": "Hari Malaysia"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Hari Krismas"
+    }
+  ]
+}

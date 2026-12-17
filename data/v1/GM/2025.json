@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GM",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2025-02-18",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2025-03-27",
+      "name": "Lialat-Ul-Qadr"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "Koriteh"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Koriteh"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2025-05-25",
+      "name": "Africa Liberation Day"
+    },
+    {
+      "date": "2025-05-26",
+      "name": "Africa Liberation Day (observed)"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Tobaski"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Tobaski"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Tobaski (observed)"
+    },
+    {
+      "date": "2025-07-05",
+      "name": "Yawmul Ashura"
+    },
+    {
+      "date": "2025-07-07",
+      "name": "Yawmul Ashura (observed)"
+    },
+    {
+      "date": "2025-07-22",
+      "name": "July 22 Revolution Day"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Feast of the Assumption"
+    },
+    {
+      "date": "2025-09-04",
+      "name": "Mawlid Nabi (estimated)"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Boxing Day"
+    }
+  ]
+}

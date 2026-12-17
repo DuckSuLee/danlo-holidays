@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MH",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2028-03-01",
+      "name": "Nuclear Victims Remembrance Day"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "2028-07-07",
+      "name": "Fisherman's Day"
+    },
+    {
+      "date": "2028-09-01",
+      "name": "Dri-jerbal Day"
+    },
+    {
+      "date": "2028-09-29",
+      "name": "Manit Day"
+    },
+    {
+      "date": "2028-11-17",
+      "name": "President's Day"
+    },
+    {
+      "date": "2028-12-01",
+      "name": "Gospel Day"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

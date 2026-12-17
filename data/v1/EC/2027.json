@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "EC",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "Carnaval"
+    },
+    {
+      "date": "2027-02-09",
+      "name": "Carnaval"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2027-04-30",
+      "name": "Día del Trabajo (observado)"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2027-05-24",
+      "name": "Batalla de Pichincha"
+    },
+    {
+      "date": "2027-08-09",
+      "name": "Primer Grito de Independencia (observado)"
+    },
+    {
+      "date": "2027-08-10",
+      "name": "Primer Grito de Independencia"
+    },
+    {
+      "date": "2027-10-08",
+      "name": "Independencia de Guayaquil (observado)"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "Independencia de Guayaquil"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "Independencia de Cuenca (observado)"
+    },
+    {
+      "date": "2027-11-02",
+      "name": "Día de Difuntos"
+    },
+    {
+      "date": "2027-11-03",
+      "name": "Independencia de Cuenca"
+    },
+    {
+      "date": "2027-12-24",
+      "name": "Navidad (observado)"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Navidad"
+    },
+    {
+      "date": "2027-12-31",
+      "name": "Año Nuevo (observado)"
+    }
+  ]
+}

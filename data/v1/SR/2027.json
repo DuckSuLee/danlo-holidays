@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SR",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Nieuwjaarsdag"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Chinees Nieuwjaar"
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Ied-Ul-Fitre (geschat)"
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Holi-Phagwa"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Goede vrijdag"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Tweede paasdag"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Dag van de Arbeid"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Ied-Ul-Adha (geschat)"
+    },
+    {
+      "date": "2027-07-01",
+      "name": "Dag der Vrijheden"
+    },
+    {
+      "date": "2027-08-09",
+      "name": "Dag der Inheemsen"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "Dag der Marrons"
+    },
+    {
+      "date": "2027-10-28",
+      "name": "Divali"
+    },
+    {
+      "date": "2027-11-25",
+      "name": "Onafhankelijkheidsdag"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Eerste kerstdag"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Tweede kerstdag"
+    }
+  ]
+}

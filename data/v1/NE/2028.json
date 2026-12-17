@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "NE",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Jour de l'An"
+    },
+    {
+      "date": "2028-02-23",
+      "name": "Laylat al-Qadr (estimé)"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Korité (estimé)"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2028-04-24",
+      "name": "Fête nationale de la Concorde"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Journée internationale du travail"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Tabaski (estimé)"
+    },
+    {
+      "date": "2028-05-06",
+      "name": "Lendemain de la Tabaski (estimé)"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Jour de l'An musulman (estimé)"
+    },
+    {
+      "date": "2028-07-26",
+      "name": "Anniversaire du coup d'État du CNSP"
+    },
+    {
+      "date": "2028-08-03",
+      "name": "L'anniversaire de la proclamation de l'indépendance; Mouloud (estimé)"
+    },
+    {
+      "date": "2028-12-18",
+      "name": "Fête nationale"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Noël"
+    }
+  ]
+}

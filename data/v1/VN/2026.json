@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "VN",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Tết Dương lịch"
+    },
+    {
+      "date": "2026-01-02",
+      "name": "Ngày nghỉ (thay cho ngày 10/01/2026)"
+    },
+    {
+      "date": "2026-02-16",
+      "name": "Giao thừa Tết Nguyên Đán"
+    },
+    {
+      "date": "2026-02-17",
+      "name": "Tết Nguyên Đán"
+    },
+    {
+      "date": "2026-02-18",
+      "name": "Mùng hai Tết Nguyên Đán"
+    },
+    {
+      "date": "2026-02-19",
+      "name": "Mùng ba Tết Nguyên Đán"
+    },
+    {
+      "date": "2026-02-20",
+      "name": "Mùng bốn Tết Nguyên Đán"
+    },
+    {
+      "date": "2026-04-26",
+      "name": "Ngày Giỗ Tổ Hùng Vương"
+    },
+    {
+      "date": "2026-04-27",
+      "name": "Ngày Giỗ Tổ Hùng Vương (nghỉ bù)"
+    },
+    {
+      "date": "2026-04-30",
+      "name": "Ngày Chiến thắng"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Ngày Quốc tế Lao động"
+    },
+    {
+      "date": "2026-08-31",
+      "name": "Ngày nghỉ (thay cho ngày 22/08/2026)"
+    },
+    {
+      "date": "2026-09-01",
+      "name": "Quốc khánh"
+    },
+    {
+      "date": "2026-09-02",
+      "name": "Quốc khánh"
+    },
+    {
+      "date": "2026-11-24",
+      "name": "Ngày Văn hóa Việt Nam"
+    }
+  ]
+}

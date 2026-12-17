@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "XK",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Viti i Ri"
+    },
+    {
+      "date": "2025-01-02",
+      "name": "Viti i Ri"
+    },
+    {
+      "date": "2025-01-07",
+      "name": "Krishtlindjet Ortodokse"
+    },
+    {
+      "date": "2025-02-17",
+      "name": "Dita e Pavarësisë së Republikës së Kosovës"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "Bajrami i Madh, dita e parë (e vlerësuar)"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Bajrami i Madh, dita e parë (ditë pushimi e shtyrë, e vlerësuar)"
+    },
+    {
+      "date": "2025-04-09",
+      "name": "Dita e Kushtetutës së Republikës së Kosovës"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Pashkët Katolike; Pashkët Ortodokse"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Pashkët Katolike (ditë pushimi e shtyrë); Pashkët Ortodokse (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Dita Ndërkombëtare e Punës"
+    },
+    {
+      "date": "2025-05-09",
+      "name": "Dita e Evropës"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Bajrami i Vogël, dita e parë (e vlerësuar)"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Krishtlindjet Katolike"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MY",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-02-06",
+      "name": "Tahun Baharu Cina"
+    },
+    {
+      "date": "2027-02-07",
+      "name": "Tahun Baharu Cina (Hari Kedua)"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "Cuti Tahun Baharu Cina (Hari Kedua)"
+    },
+    {
+      "date": "2027-03-10",
+      "name": "Hari Raya Puasa"
+    },
+    {
+      "date": "2027-03-11",
+      "name": "Hari Raya Puasa (Hari Kedua)"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Hari Pekerja"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Hari Raya Qurban"
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Hari Wesak"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "Awal Muharam"
+    },
+    {
+      "date": "2027-06-07",
+      "name": "Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Hari Keputeraan Nabi Muhammad S.A.W."
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Cuti Hari Keputeraan Nabi Muhammad S.A.W."
+    },
+    {
+      "date": "2027-08-31",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "2027-09-16",
+      "name": "Hari Malaysia"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Hari Krismas"
+    }
+  ]
+}

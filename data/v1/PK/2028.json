@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "PK",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-02-05",
+      "name": "Kashmir Solidarity Day"
+    },
+    {
+      "date": "2028-02-27",
+      "name": "Eid-ul-Fitr (estimated)"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Eid-ul-Fitr (estimated)"
+    },
+    {
+      "date": "2028-02-29",
+      "name": "Eid-ul-Fitr (estimated)"
+    },
+    {
+      "date": "2028-03-23",
+      "name": "Pakistan Day"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2028-05-06",
+      "name": "Eid-ul-Adha (estimated)"
+    },
+    {
+      "date": "2028-05-07",
+      "name": "Eid-ul-Adha (estimated)"
+    },
+    {
+      "date": "2028-05-08",
+      "name": "Eid-ul-Adha (estimated)"
+    },
+    {
+      "date": "2028-05-28",
+      "name": "Youm-e-Takbeer"
+    },
+    {
+      "date": "2028-06-03",
+      "name": "Ashura (estimated)"
+    },
+    {
+      "date": "2028-06-04",
+      "name": "Ashura (estimated)"
+    },
+    {
+      "date": "2028-08-04",
+      "name": "Eid Milad-un-Nabi (estimated)"
+    },
+    {
+      "date": "2028-08-14",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2028-11-09",
+      "name": "Iqbal Day"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Quaid-e-Azam Day"
+    }
+  ]
+}

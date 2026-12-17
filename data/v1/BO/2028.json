@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BO",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-01-22",
+      "name": "Día de la Creación del Estado Plurinacional de Bolivia"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Carnaval"
+    },
+    {
+      "date": "2028-02-29",
+      "name": "Carnaval"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2028-06-15",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "2028-06-21",
+      "name": "Año Nuevo Aymara Amazónico"
+    },
+    {
+      "date": "2028-08-06",
+      "name": "Día de la Independencia de Bolivia"
+    },
+    {
+      "date": "2028-08-07",
+      "name": "Día de la Independencia de Bolivia (observado)"
+    },
+    {
+      "date": "2028-10-17",
+      "name": "Día de la Dignidad Nacional"
+    },
+    {
+      "date": "2028-11-02",
+      "name": "Día de Todos los Difuntos"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

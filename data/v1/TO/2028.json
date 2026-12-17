@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TO",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "ʻUluaki ʻAho ʻo e Taʻu Foʻou"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Falaite Lelei"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Monite ʻo e Toetuʻu"
+    },
+    {
+      "date": "2028-04-25",
+      "name": "ʻAho Anzac"
+    },
+    {
+      "date": "2028-06-05",
+      "name": "ʻAho Tauʻataina (fakatokangaʻi)"
+    },
+    {
+      "date": "2028-07-04",
+      "name": "ʻAho ʻAloʻi ʻo ʻEne ʻAfio ko e Tuʻi ʻo Tonga ʻoku lolotonga Pule"
+    },
+    {
+      "date": "2028-09-17",
+      "name": "ʻAho ʻAloʻi ʻo e ʻEa ki he Kalauni ʻo Tonga"
+    },
+    {
+      "date": "2028-09-18",
+      "name": "ʻAho ʻAloʻi ʻo e ʻEa ki he Kalauni ʻo Tonga (fakatokangaʻi)"
+    },
+    {
+      "date": "2028-11-06",
+      "name": "ʻAho Konisitutone (fakatokangaʻi)"
+    },
+    {
+      "date": "2028-12-04",
+      "name": "ʻAho Fakamanatu ʻo e Hilifaki Kalauni ʻo ʻEne ʻAfio ko Siaosi Tupou I"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "ʻAho Kilisimasi"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "ʻAho 2 ʻo e Kilisimasi"
+    }
+  ]
+}

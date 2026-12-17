@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "ME",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Nova godina"
+    },
+    {
+      "date": "2028-01-02",
+      "name": "Nova godina"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "Nova godina (neradni dan)"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Praznik rada"
+    },
+    {
+      "date": "2028-05-02",
+      "name": "Praznik rada"
+    },
+    {
+      "date": "2028-05-21",
+      "name": "Dan nezavisnosti"
+    },
+    {
+      "date": "2028-05-22",
+      "name": "Dan nezavisnosti"
+    },
+    {
+      "date": "2028-05-23",
+      "name": "Dan nezavisnosti (neradni dan)"
+    },
+    {
+      "date": "2028-07-13",
+      "name": "Dan državnosti"
+    },
+    {
+      "date": "2028-07-14",
+      "name": "Dan državnosti"
+    },
+    {
+      "date": "2028-11-13",
+      "name": "Njegošev dan"
+    }
+  ]
+}

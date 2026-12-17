@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TO",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "ʻUluaki ʻAho ʻo e Taʻu Foʻou"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Falaite Lelei"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Monite ʻo e Toetuʻu"
+    },
+    {
+      "date": "2026-04-25",
+      "name": "ʻAho Anzac"
+    },
+    {
+      "date": "2026-06-08",
+      "name": "ʻAho Tauʻataina (fakatokangaʻi)"
+    },
+    {
+      "date": "2026-07-04",
+      "name": "ʻAho ʻAloʻi ʻo ʻEne ʻAfio ko e Tuʻi ʻo Tonga ʻoku lolotonga Pule"
+    },
+    {
+      "date": "2026-09-17",
+      "name": "ʻAho ʻAloʻi ʻo e ʻEa ki he Kalauni ʻo Tonga"
+    },
+    {
+      "date": "2026-11-02",
+      "name": "ʻAho Konisitutone (fakatokangaʻi)"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "ʻAho Fakamanatu ʻo e Hilifaki Kalauni ʻo ʻEne ʻAfio ko Siaosi Tupou I (fakatokangaʻi)"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "ʻAho Kilisimasi"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "ʻAho 2 ʻo e Kilisimasi"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GN",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Fête du Nouvel an"
+    },
+    {
+      "date": "2028-02-23",
+      "name": "Lendemain de la nuit Lailatoul Qadr (estimé)"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Jour de l'Aïd el-Fitr (estimé)"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Fête du Travail"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Jour de la Tabaski (estimé)"
+    },
+    {
+      "date": "2028-05-06",
+      "name": "Lendemain de la Tabaski (estimé)"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Anniversaire de l'Union Africaine"
+    },
+    {
+      "date": "2028-08-03",
+      "name": "Lendemain de la nuit du Maoloud (estimé)"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2028-10-02",
+      "name": "Fête anniversaire de l'indépendance de la Guinée"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Fête de Noël"
+    }
+  ]
+}

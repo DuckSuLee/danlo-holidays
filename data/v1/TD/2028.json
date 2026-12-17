@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TD",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Jour de l'An"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Aïd El Fitir (estimé)"
+    },
+    {
+      "date": "2028-03-08",
+      "name": "Journée internationale de la femme"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Fête du Travail"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Aïd El Adha (estimé)"
+    },
+    {
+      "date": "2028-08-03",
+      "name": "Maouloud El Nebi (estimé)"
+    },
+    {
+      "date": "2028-08-11",
+      "name": "Anniversaire de la Proclamation de l'Indépendance"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Fête de la Toussaint"
+    },
+    {
+      "date": "2028-11-28",
+      "name": "Anniversaire de la Proclamation de la République"
+    },
+    {
+      "date": "2028-12-01",
+      "name": "Journée de la Liberté et de la Démocratie"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Fête de Noël"
+    }
+  ]
+}

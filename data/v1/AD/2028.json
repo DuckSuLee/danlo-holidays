@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AD",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Cap d'Any"
+    },
+    {
+      "date": "2028-01-06",
+      "name": "Reis"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Carnaval"
+    },
+    {
+      "date": "2028-03-14",
+      "name": "Dia de la Constitució"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Divendres Sant"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Dilluns de Pasqua"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Festa del treball"
+    },
+    {
+      "date": "2028-06-05",
+      "name": "Dilluns de Pentecosta"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Assumpció"
+    },
+    {
+      "date": "2028-09-08",
+      "name": "Nostra Senyora de Meritxell"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Tots Sants"
+    },
+    {
+      "date": "2028-12-08",
+      "name": "Immaculada Concepció"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Nadal"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Sant Esteve"
+    }
+  ]
+}

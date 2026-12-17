@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AO",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Dia do Ano Novo"
+    },
+    {
+      "date": "2027-02-04",
+      "name": "Dia do Início da Luta Armada de Libertação Nacional"
+    },
+    {
+      "date": "2027-02-05",
+      "name": "Dia do Início da Luta Armada de Libertação Nacional (ponte)"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "Dia do Carnaval (ponte)"
+    },
+    {
+      "date": "2027-02-09",
+      "name": "Dia do Carnaval"
+    },
+    {
+      "date": "2027-03-08",
+      "name": "Dia Internacional da Mulher"
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Dia da Libertação da África Austral (ponte)"
+    },
+    {
+      "date": "2027-03-23",
+      "name": "Dia da Libertação da África Austral"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "Dia da Paz e Reconciliação Nacional"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Dia Internacional do Trabalhador"
+    },
+    {
+      "date": "2027-09-17",
+      "name": "Dia do Fundador da Nação e do Herói Nacional"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "Dia dos Finados (ponte)"
+    },
+    {
+      "date": "2027-11-02",
+      "name": "Dia dos Finados"
+    },
+    {
+      "date": "2027-11-11",
+      "name": "Dia da Independência Nacional"
+    },
+    {
+      "date": "2027-11-12",
+      "name": "Dia da Independência Nacional (ponte)"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Dia de Natal e da Família"
+    }
+  ]
+}

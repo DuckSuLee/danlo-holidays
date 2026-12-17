@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SC",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2026-01-02",
+      "name": "New Year Holiday"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2026-04-04",
+      "name": "Easter Saturday"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2026-06-04",
+      "name": "The Fete Dieu"
+    },
+    {
+      "date": "2026-06-18",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "2026-06-29",
+      "name": "Independence (National) Day"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "2026-11-01",
+      "name": "All Saints Day"
+    },
+    {
+      "date": "2026-11-02",
+      "name": "All Saints Day (observed)"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "The Feast of the Immaculate Conception"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

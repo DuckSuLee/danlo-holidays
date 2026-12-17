@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "FM",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2027-03-31",
+      "name": "Micronesian Culture and Tradition Day"
+    },
+    {
+      "date": "2027-05-10",
+      "name": "Federated States of Micronesia Day"
+    },
+    {
+      "date": "2027-10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "2027-10-25",
+      "name": "United Nations Day (observed)"
+    },
+    {
+      "date": "2027-11-03",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2027-11-11",
+      "name": "FSM Veterans of Foreign Wars Day"
+    },
+    {
+      "date": "2027-11-23",
+      "name": "Presidents Day"
+    },
+    {
+      "date": "2027-12-24",
+      "name": "Christmas Day (observed)"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2027-12-31",
+      "name": "New Year's Day (observed)"
+    }
+  ]
+}

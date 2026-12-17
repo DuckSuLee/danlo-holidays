@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MD",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "2025-01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "2025-01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "2025-03-08",
+      "name": "Ziua internațională a femeii"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Paștele"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Paștele"
+    },
+    {
+      "date": "2025-04-28",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Ziua internațională a solidarității oamenilor muncii"
+    },
+    {
+      "date": "2025-05-09",
+      "name": "Ziua Europei; Ziua Victoriei și a comemorării eroilor căzuți pentru Independența Patriei"
+    },
+    {
+      "date": "2025-06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "2025-08-27",
+      "name": "Ziua independenței Republicii Moldova"
+    },
+    {
+      "date": "2025-08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ]
+}

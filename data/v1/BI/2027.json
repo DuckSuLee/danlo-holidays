@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BI",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2027-02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Aid-El-Fithr (estimé)"
+    },
+    {
+      "date": "2027-04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Aid-El-Adha (estimé)"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Aid-El-Adha (observé, estimé)"
+    },
+    {
+      "date": "2027-06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "2027-07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Assomption (observé)"
+    },
+    {
+      "date": "2027-10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "2027-10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Noël"
+    }
+  ]
+}

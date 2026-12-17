@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "VN",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Tết Dương lịch"
+    },
+    {
+      "date": "2025-01-27",
+      "name": "29 Tết"
+    },
+    {
+      "date": "2025-01-28",
+      "name": "Giao thừa Tết Nguyên Đán"
+    },
+    {
+      "date": "2025-01-29",
+      "name": "Tết Nguyên Đán"
+    },
+    {
+      "date": "2025-01-30",
+      "name": "Mùng hai Tết Nguyên Đán"
+    },
+    {
+      "date": "2025-01-31",
+      "name": "Mùng ba Tết Nguyên Đán"
+    },
+    {
+      "date": "2025-02-01",
+      "name": "Mùng bốn Tết Nguyên Đán"
+    },
+    {
+      "date": "2025-04-07",
+      "name": "Ngày Giỗ Tổ Hùng Vương"
+    },
+    {
+      "date": "2025-04-30",
+      "name": "Ngày Chiến thắng"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Ngày Quốc tế Lao động"
+    },
+    {
+      "date": "2025-05-02",
+      "name": "Ngày nghỉ (thay cho ngày 26/04/2025)"
+    },
+    {
+      "date": "2025-09-01",
+      "name": "Quốc khánh"
+    },
+    {
+      "date": "2025-09-02",
+      "name": "Quốc khánh"
+    }
+  ]
+}

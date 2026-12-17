@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CA",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2027-07-01",
+      "name": "Canada Day"
+    },
+    {
+      "date": "2027-09-06",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Christmas Day (observed)"
+    }
+  ]
+}

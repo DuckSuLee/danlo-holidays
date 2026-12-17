@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CV",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "2028-01-13",
+      "name": "Dia da Liberdade e da Democracia"
+    },
+    {
+      "date": "2028-01-20",
+      "name": "Dia da Nacionalidade e dos Heróis Nacionais"
+    },
+    {
+      "date": "2028-03-01",
+      "name": "Quarta-feira de Cinzas"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Sexta-feira Santa"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "Páscoa"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "2028-06-01",
+      "name": "Dia Mundial da Criança"
+    },
+    {
+      "date": "2028-07-05",
+      "name": "Dia da Independência Nacional"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Dia da Assunção"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Dia do Natal"
+    }
+  ]
+}

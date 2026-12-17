@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "NO",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Første nyttårsdag"
+    },
+    {
+      "date": "2025-04-17",
+      "name": "Skjærtorsdag"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Langfredag"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Første påskedag"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Andre påskedag"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Arbeidernes dag"
+    },
+    {
+      "date": "2025-05-17",
+      "name": "Grunnlovsdag"
+    },
+    {
+      "date": "2025-05-29",
+      "name": "Kristi himmelfartsdag"
+    },
+    {
+      "date": "2025-06-08",
+      "name": "Første pinsedag"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Andre pinsedag"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Første juledag"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Andre juledag"
+    }
+  ]
+}

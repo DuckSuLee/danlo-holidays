@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "FJ",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2028-04-15",
+      "name": "Easter Saturday"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2028-05-15",
+      "name": "Girmit Day"
+    },
+    {
+      "date": "2028-05-26",
+      "name": "Ratu Sir Lala Sukuna Day"
+    },
+    {
+      "date": "2028-08-03",
+      "name": "Prophet Mohammed's Birthday (estimated)"
+    },
+    {
+      "date": "2028-10-10",
+      "name": "Fiji Day"
+    },
+    {
+      "date": "2028-10-17",
+      "name": "Diwali (estimated)"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Boxing Day"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GQ",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2027-03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "2027-03-25",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "2027-05-03",
+      "name": "Día Internacional del Trabajo (observado)"
+    },
+    {
+      "date": "2027-05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "2027-05-27",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "2027-06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "2027-06-07",
+      "name": "Natalicio de Su Excelencia el Presidente de la República (observado)"
+    },
+    {
+      "date": "2027-08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Día de la Constitución (observado)"
+    },
+    {
+      "date": "2027-10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "2027-12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Día de Navidad (observado)"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BI",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2028-02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Aid-El-Fithr (estimé)"
+    },
+    {
+      "date": "2028-04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Aid-El-Adha (estimé)"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "2028-06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "2028-07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2028-10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "2028-10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Noël"
+    }
+  ]
+}

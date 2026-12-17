@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "HN",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Día de las Américas; Viernes Santo"
+    },
+    {
+      "date": "2028-04-15",
+      "name": "Sábado de Gloria"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2028-09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2028-10-04",
+      "name": "Semana Morazánica"
+    },
+    {
+      "date": "2028-10-05",
+      "name": "Semana Morazánica"
+    },
+    {
+      "date": "2028-10-06",
+      "name": "Semana Morazánica"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CA",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2028-07-01",
+      "name": "Canada Day"
+    },
+    {
+      "date": "2028-09-04",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SI",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "novo leto"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "novo leto"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "Prešernov dan, slovenski kulturni praznik"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "velikonočna nedelja"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "velikonočni ponedeljek"
+    },
+    {
+      "date": "2027-04-27",
+      "name": "dan upora proti okupatorju"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "praznik dela"
+    },
+    {
+      "date": "2027-05-02",
+      "name": "praznik dela"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "binkoštna nedelja"
+    },
+    {
+      "date": "2027-06-25",
+      "name": "dan državnosti"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Marijino vnebovzetje"
+    },
+    {
+      "date": "2027-10-31",
+      "name": "dan reformacije"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "dan spomina na mrtve"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "božič"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "dan samostojnosti in enotnosti"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BN",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "2025-01-27",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "2025-01-29",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "2025-02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "2025-02-24",
+      "name": "Hari Kebangsaan (sebagai ganti)"
+    },
+    {
+      "date": "2025-03-02",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "2025-03-03",
+      "name": "Hari Pertama Berpuasa (sebagai ganti)"
+    },
+    {
+      "date": "2025-03-18",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "2025-04-01",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "2025-04-02",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "2025-05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "2025-06-27",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "2025-06-28",
+      "name": "Awal Tahun Hijrah (sebagai ganti)"
+    },
+    {
+      "date": "2025-07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "2025-09-05",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "2025-09-06",
+      "name": "Maulidur Rasul (sebagai ganti)"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Hari Natal"
+    }
+  ]
+}

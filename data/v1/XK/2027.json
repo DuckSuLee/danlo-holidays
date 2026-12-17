@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "XK",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Viti i Ri"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Viti i Ri"
+    },
+    {
+      "date": "2027-01-04",
+      "name": "Viti i Ri (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2027-01-07",
+      "name": "Krishtlindjet Ortodokse"
+    },
+    {
+      "date": "2027-02-17",
+      "name": "Dita e Pavarësisë së Republikës së Kosovës"
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Bajrami i Madh, dita e parë (e vlerësuar)"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Pashkët Katolike"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Pashkët Katolike (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2027-04-09",
+      "name": "Dita e Kushtetutës së Republikës së Kosovës"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Dita Ndërkombëtare e Punës"
+    },
+    {
+      "date": "2027-05-02",
+      "name": "Pashkët Ortodokse"
+    },
+    {
+      "date": "2027-05-03",
+      "name": "Dita Ndërkombëtare e Punës (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2027-05-04",
+      "name": "Pashkët Ortodokse (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2027-05-09",
+      "name": "Dita e Evropës"
+    },
+    {
+      "date": "2027-05-10",
+      "name": "Dita e Evropës (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Bajrami i Vogël, dita e parë (e vlerësuar)"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Bajrami i Vogël, dita e parë (ditë pushimi e shtyrë, e vlerësuar)"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Krishtlindjet Katolike"
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Krishtlindjet Katolike (ditë pushimi e shtyrë)"
+    }
+  ]
+}

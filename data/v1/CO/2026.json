@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CO",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2026-01-12",
+      "name": "Día de los Reyes Magos (observado)"
+    },
+    {
+      "date": "2026-03-23",
+      "name": "Día de San José (observado)"
+    },
+    {
+      "date": "2026-04-02",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2026-05-18",
+      "name": "Ascensión del señor (observado)"
+    },
+    {
+      "date": "2026-06-08",
+      "name": "Corpus Christi (observado)"
+    },
+    {
+      "date": "2026-06-15",
+      "name": "Sagrado Corazón (observado)"
+    },
+    {
+      "date": "2026-06-29",
+      "name": "San Pedro y San Pablo"
+    },
+    {
+      "date": "2026-07-13",
+      "name": "Día de Nuestra Señora del Rosario de Chiquinquirá (observado)"
+    },
+    {
+      "date": "2026-07-20",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2026-08-07",
+      "name": "Batalla de Boyacá"
+    },
+    {
+      "date": "2026-08-17",
+      "name": "La Asunción (observado)"
+    },
+    {
+      "date": "2026-10-12",
+      "name": "Día de la Raza"
+    },
+    {
+      "date": "2026-11-02",
+      "name": "Día de Todos los Santos (observado)"
+    },
+    {
+      "date": "2026-11-16",
+      "name": "Independencia de Cartagena (observado)"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "La Inmaculada Concepción"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

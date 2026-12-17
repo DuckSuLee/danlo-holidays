@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BF",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2027-01-03",
+      "name": "Revolution Day"
+    },
+    {
+      "date": "2027-01-04",
+      "name": "Revolution Day (observed)"
+    },
+    {
+      "date": "2027-03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Eid al-Fitr (estimated)"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Eid al-Adha (estimated)"
+    },
+    {
+      "date": "2027-08-05",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2027-08-14",
+      "name": "Mawlid (estimated)"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Assumption Day (observed)"
+    },
+    {
+      "date": "2027-10-31",
+      "name": "Martyrs' Day"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "All Saints' Day; Martyrs' Day (observed)"
+    },
+    {
+      "date": "2027-12-11",
+      "name": "Proclamation of Independence Day"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

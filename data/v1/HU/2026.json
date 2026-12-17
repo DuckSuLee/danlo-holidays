@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "HU",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Újév"
+    },
+    {
+      "date": "2026-01-02",
+      "name": "Pihenőnap (2026. 01. 10.-től helyettesítve)"
+    },
+    {
+      "date": "2026-03-15",
+      "name": "Nemzeti ünnep"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Nagypéntek"
+    },
+    {
+      "date": "2026-04-05",
+      "name": "Húsvét"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Húsvét Hétfő"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "A Munka ünnepe"
+    },
+    {
+      "date": "2026-05-24",
+      "name": "Pünkösd"
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Pünkösdhétfő"
+    },
+    {
+      "date": "2026-08-20",
+      "name": "Az államalapítás ünnepe"
+    },
+    {
+      "date": "2026-08-21",
+      "name": "Pihenőnap (2026. 08. 08.-től helyettesítve)"
+    },
+    {
+      "date": "2026-10-23",
+      "name": "Nemzeti ünnep"
+    },
+    {
+      "date": "2026-11-01",
+      "name": "Mindenszentek"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Szenteste"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Karácsony"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Karácsony másnapja"
+    }
+  ]
+}

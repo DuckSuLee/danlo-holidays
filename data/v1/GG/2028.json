@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GG",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "New Year's Day (substitute day)"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "May Day Bank Holiday"
+    },
+    {
+      "date": "2028-05-09",
+      "name": "Liberation Day"
+    },
+    {
+      "date": "2028-05-29",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "2028-08-28",
+      "name": "Summer Bank Holiday"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Boxing Day"
+    }
+  ]
+}

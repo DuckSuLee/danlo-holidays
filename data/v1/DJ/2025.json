@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "DJ",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Nouvel an"
+    },
+    {
+      "date": "2025-01-27",
+      "name": "Al Isra et Al Mirague (estimé)"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "Eid al-Fitr (estimé)"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Eid al-Fitr deuxième jour (estimé)"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "2025-06-05",
+      "name": "Arafat (estimé)"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Eid al-Adha (estimé)"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Eid al-Adha deuxième jour (estimé)"
+    },
+    {
+      "date": "2025-06-26",
+      "name": "Nouvel an musulman (estimé)"
+    },
+    {
+      "date": "2025-06-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "2025-06-28",
+      "name": "Fête de l'indépendance deuxième jour"
+    },
+    {
+      "date": "2025-09-04",
+      "name": "Anniversaire du prophète Muhammad (estimé)"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Noël"
+    }
+  ]
+}

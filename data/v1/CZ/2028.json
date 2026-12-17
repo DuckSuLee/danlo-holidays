@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CZ",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Den obnovy samostatného českého státu; Nový rok"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Velký pátek"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Velikonoční pondělí"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Svátek práce"
+    },
+    {
+      "date": "2028-05-08",
+      "name": "Den vítězství"
+    },
+    {
+      "date": "2028-07-05",
+      "name": "Den slovanských věrozvěstů Cyrila a Metoděje"
+    },
+    {
+      "date": "2028-07-06",
+      "name": "Den upálení mistra Jana Husa"
+    },
+    {
+      "date": "2028-09-28",
+      "name": "Den české státnosti"
+    },
+    {
+      "date": "2028-10-28",
+      "name": "Den vzniku samostatného československého státu"
+    },
+    {
+      "date": "2028-11-17",
+      "name": "Den boje za svobodu a demokracii a Mezinárodní den studentstva"
+    },
+    {
+      "date": "2028-12-24",
+      "name": "Štědrý den"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "1. svátek vánoční"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "2. svátek vánoční"
+    }
+  ]
+}

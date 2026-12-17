@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GS",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2025-01-17",
+      "name": "Possession Day"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2025-04-25",
+      "name": "Liberation Day"
+    },
+    {
+      "date": "2025-05-20",
+      "name": "Shackleton Day"
+    },
+    {
+      "date": "2025-06-20",
+      "name": "Mid-winter Day (observed)"
+    },
+    {
+      "date": "2025-06-21",
+      "name": "Mid-winter Day"
+    },
+    {
+      "date": "2025-10-30",
+      "name": "Environment Day"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Boxing Day"
+    }
+  ]
+}

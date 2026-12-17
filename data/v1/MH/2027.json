@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MH",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2027-03-01",
+      "name": "Nuclear Victims Remembrance Day"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2027-04-30",
+      "name": "Constitution Day Holiday"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "2027-07-02",
+      "name": "Fisherman's Day"
+    },
+    {
+      "date": "2027-09-03",
+      "name": "Dri-jerbal Day"
+    },
+    {
+      "date": "2027-09-24",
+      "name": "Manit Day"
+    },
+    {
+      "date": "2027-11-15",
+      "name": "General Election Day"
+    },
+    {
+      "date": "2027-11-17",
+      "name": "President's Day"
+    },
+    {
+      "date": "2027-12-03",
+      "name": "Gospel Day"
+    },
+    {
+      "date": "2027-12-24",
+      "name": "Christmas Day Holiday"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2027-12-31",
+      "name": "New Year's Day Holiday"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GT",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2028-04-15",
+      "name": "Sábado Santo"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2028-07-03",
+      "name": "Día del Ejército"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Día de la Asunción"
+    },
+    {
+      "date": "2028-09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2028-10-20",
+      "name": "Día de la Revolución"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Día de Todos los Santos"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Día de Navidad"
+    }
+  ]
+}

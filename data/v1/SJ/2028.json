@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SJ",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Første nyttårsdag"
+    },
+    {
+      "date": "2028-04-13",
+      "name": "Skjærtorsdag"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Langfredag"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "Første påskedag"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Andre påskedag"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Arbeidernes dag"
+    },
+    {
+      "date": "2028-05-17",
+      "name": "Grunnlovsdag"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Kristi himmelfartsdag"
+    },
+    {
+      "date": "2028-06-04",
+      "name": "Første pinsedag"
+    },
+    {
+      "date": "2028-06-05",
+      "name": "Andre pinsedag"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Første juledag"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Andre juledag"
+    }
+  ]
+}

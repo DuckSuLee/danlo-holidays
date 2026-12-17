@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "VG",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2027-03-01",
+      "name": "The Anniversary of the Birth of Hamilton Lavity Stoutt"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "2027-06-11",
+      "name": "Sovereign's Birthday"
+    },
+    {
+      "date": "2027-07-05",
+      "name": "Virgin Islands Day"
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Emancipation Monday"
+    },
+    {
+      "date": "2027-08-03",
+      "name": "Emancipation Tuesday"
+    },
+    {
+      "date": "2027-08-04",
+      "name": "Emancipation Wednesday"
+    },
+    {
+      "date": "2027-10-18",
+      "name": "Heroes and Foreparents Day"
+    },
+    {
+      "date": "2027-11-22",
+      "name": "The Great March of 1949 and Restoration Day"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Boxing Day"
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Christmas Day (observed)"
+    },
+    {
+      "date": "2027-12-28",
+      "name": "Boxing Day (observed)"
+    }
+  ]
+}

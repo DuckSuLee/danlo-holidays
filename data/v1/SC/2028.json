@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SC",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2028-01-02",
+      "name": "New Year Holiday"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "New Year Holiday (observed)"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2028-04-15",
+      "name": "Easter Saturday"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2028-06-15",
+      "name": "The Fete Dieu"
+    },
+    {
+      "date": "2028-06-18",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "2028-06-19",
+      "name": "Constitution Day (observed)"
+    },
+    {
+      "date": "2028-06-29",
+      "name": "Independence (National) Day"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "All Saints Day"
+    },
+    {
+      "date": "2028-12-08",
+      "name": "The Feast of the Immaculate Conception"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

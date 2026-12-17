@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "ME",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Nova godina"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Nova godina"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Praznik rada"
+    },
+    {
+      "date": "2027-05-02",
+      "name": "Praznik rada"
+    },
+    {
+      "date": "2027-05-03",
+      "name": "Praznik rada (neradni dan)"
+    },
+    {
+      "date": "2027-05-21",
+      "name": "Dan nezavisnosti"
+    },
+    {
+      "date": "2027-05-22",
+      "name": "Dan nezavisnosti"
+    },
+    {
+      "date": "2027-07-13",
+      "name": "Dan državnosti"
+    },
+    {
+      "date": "2027-07-14",
+      "name": "Dan državnosti"
+    },
+    {
+      "date": "2027-11-13",
+      "name": "Njegošev dan"
+    }
+  ]
+}

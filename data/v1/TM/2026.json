@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TM",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Täze ýyl"
+    },
+    {
+      "date": "2026-03-08",
+      "name": "Halkara zenanlar güni"
+    },
+    {
+      "date": "2026-03-09",
+      "name": "Halkara zenanlar güni (dynç güni)"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Oraza baýramy (çak edilýär)"
+    },
+    {
+      "date": "2026-03-21",
+      "name": "Milli bahar baýramy"
+    },
+    {
+      "date": "2026-03-22",
+      "name": "Milli bahar baýramy"
+    },
+    {
+      "date": "2026-03-23",
+      "name": "Milli bahar baýramy (dynç güni)"
+    },
+    {
+      "date": "2026-05-18",
+      "name": "Türkmenistanyň Konstitusiýasynyň we Döwlet baýdagynyň güni"
+    },
+    {
+      "date": "2026-05-27",
+      "name": "Gurban baýramy (çak edilýär)"
+    },
+    {
+      "date": "2026-09-27",
+      "name": "Türkmenistanyň Garaşsyzlyk güni"
+    },
+    {
+      "date": "2026-09-28",
+      "name": "Iş güni däl"
+    },
+    {
+      "date": "2026-09-29",
+      "name": "Türkmenistanyň Garaşsyzlyk güni (dynç güni)"
+    },
+    {
+      "date": "2026-10-06",
+      "name": "Hatyra güni"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Halkara Bitaraplyk güni"
+    }
+  ]
+}

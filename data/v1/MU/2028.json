@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MU",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2028-01-02",
+      "name": "Day after New Year's Day"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "Day after New Year's Day (observed)"
+    },
+    {
+      "date": "2028-01-26",
+      "name": "Chinese Spring Festival"
+    },
+    {
+      "date": "2028-02-01",
+      "name": "Abolition of Slavery"
+    },
+    {
+      "date": "2028-02-09",
+      "name": "Thaipoosam Cavadee"
+    },
+    {
+      "date": "2028-02-23",
+      "name": "Maha Shivaratree"
+    },
+    {
+      "date": "2028-02-27",
+      "name": "Eid-ul-Fitr (estimated)"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Eid-ul-Fitr (observed, estimated)"
+    },
+    {
+      "date": "2028-03-12",
+      "name": "Independence and Republic Day"
+    },
+    {
+      "date": "2028-03-13",
+      "name": "Independence and Republic Day (observed)"
+    },
+    {
+      "date": "2028-03-27",
+      "name": "Ougadi"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Assumption of the Blessed Virgin Mary"
+    },
+    {
+      "date": "2028-08-23",
+      "name": "Ganesh Chaturthi"
+    },
+    {
+      "date": "2028-10-17",
+      "name": "Divali"
+    },
+    {
+      "date": "2028-11-02",
+      "name": "Arrival of Indentured Labourers"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

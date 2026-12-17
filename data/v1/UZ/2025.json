@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "UZ",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Yangi yil"
+    },
+    {
+      "date": "2025-01-02",
+      "name": "Dam olish kuni (04/01 2025 dan koʻchirilgan)"
+    },
+    {
+      "date": "2025-03-08",
+      "name": "Xotin-qizlar kuni"
+    },
+    {
+      "date": "2025-03-10",
+      "name": "Xotin-qizlar kuni (koʻchirilgan)"
+    },
+    {
+      "date": "2025-03-21",
+      "name": "Navroʻz bayrami"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "Roʻza hayit"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Roʻza hayit (koʻchirilgan)"
+    },
+    {
+      "date": "2025-05-09",
+      "name": "Xotira va qadrlash kuni"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Qurbon hayit"
+    },
+    {
+      "date": "2025-09-01",
+      "name": "Mustaqillik kuni"
+    },
+    {
+      "date": "2025-10-01",
+      "name": "Oʻqituvchi va murabbiylar kuni"
+    },
+    {
+      "date": "2025-12-08",
+      "name": "Oʻzbekiston Respublikasi Konstitutsiyasi kuni"
+    },
+    {
+      "date": "2025-12-31",
+      "name": "Prezidentining farmoni bilan qoʻshimcha dam olish kuni"
+    }
+  ]
+}

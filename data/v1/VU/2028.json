@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "VU",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2028-02-21",
+      "name": "Father Lini Day"
+    },
+    {
+      "date": "2028-03-05",
+      "name": "Custom Chief's Day"
+    },
+    {
+      "date": "2028-03-06",
+      "name": "Custom Chief's Day (observed)"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "2028-07-24",
+      "name": "Children's Day"
+    },
+    {
+      "date": "2028-07-30",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2028-07-31",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "2028-10-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "2028-11-29",
+      "name": "Unity Day"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Family Day"
+    }
+  ]
+}

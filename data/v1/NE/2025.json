@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "NE",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Jour de l'An"
+    },
+    {
+      "date": "2025-03-27",
+      "name": "Laylat al-Qadr"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "Korité"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Korité (observé)"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2025-04-24",
+      "name": "Fête nationale de la Concorde"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Journée internationale du travail"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Tabaski"
+    },
+    {
+      "date": "2025-06-08",
+      "name": "Lendemain de la Tabaski"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Lendemain de la Tabaski (observé)"
+    },
+    {
+      "date": "2025-06-27",
+      "name": "Jour de l'An musulman"
+    },
+    {
+      "date": "2025-07-26",
+      "name": "Anniversaire du coup d'État du CNSP"
+    },
+    {
+      "date": "2025-08-03",
+      "name": "L'anniversaire de la proclamation de l'indépendance"
+    },
+    {
+      "date": "2025-08-04",
+      "name": "L'anniversaire de la proclamation de l'indépendance (observé)"
+    },
+    {
+      "date": "2025-09-05",
+      "name": "Mouloud"
+    },
+    {
+      "date": "2025-12-18",
+      "name": "Fête nationale"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Noël"
+    }
+  ]
+}

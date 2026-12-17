@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CD",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Nouvel an"
+    },
+    {
+      "date": "2026-01-03",
+      "name": "Martyrs de l'indépendance (observé)"
+    },
+    {
+      "date": "2026-01-04",
+      "name": "Martyrs de l'indépendance"
+    },
+    {
+      "date": "2026-01-16",
+      "name": "Journée du héros national Laurent Désiré Kabila"
+    },
+    {
+      "date": "2026-01-17",
+      "name": "Journée du héros national Patrice Emery Lumumba"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Journée du combat de Simon Kimbangu et de la conscience africaine"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "2026-05-16",
+      "name": "Journée de la Révolution et des Forces Armées (observé)"
+    },
+    {
+      "date": "2026-05-17",
+      "name": "Journée de la Révolution et des Forces Armées"
+    },
+    {
+      "date": "2026-06-30",
+      "name": "Journée de l'indépendance"
+    },
+    {
+      "date": "2026-08-01",
+      "name": "Fête des parents; Journée commémorative du génocide Congolais (observé)"
+    },
+    {
+      "date": "2026-08-02",
+      "name": "Journée commémorative du génocide Congolais"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Noël"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BE",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Nieuwjaar"
+    },
+    {
+      "date": "2026-04-05",
+      "name": "Pasen"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Paasmaandag"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Dag van de Arbeid"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "O. L. H. Hemelvaart"
+    },
+    {
+      "date": "2026-05-24",
+      "name": "Pinksteren"
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Pinkstermaandag"
+    },
+    {
+      "date": "2026-07-21",
+      "name": "Nationale feestdag"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "O. L. V. Hemelvaart"
+    },
+    {
+      "date": "2026-11-01",
+      "name": "Allerheiligen"
+    },
+    {
+      "date": "2026-11-11",
+      "name": "Wapenstilstand"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Kerstmis"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "ST",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "2025-01-03",
+      "name": "Dia do Rei Amador (observado)"
+    },
+    {
+      "date": "2025-01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "2025-02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "2025-07-11",
+      "name": "Dia da Independência (observado)"
+    },
+    {
+      "date": "2025-07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "2025-09-05",
+      "name": "Dia das Forças Armadas (observado)"
+    },
+    {
+      "date": "2025-09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "2025-09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "2025-12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "2025-12-22",
+      "name": "Dia de São Tomé (observado)"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Natal"
+    }
+  ]
+}

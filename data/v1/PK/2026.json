@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "PK",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-02-05",
+      "name": "Kashmir Solidarity Day"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Eid-ul-Fitr"
+    },
+    {
+      "date": "2026-03-21",
+      "name": "Eid-ul-Fitr"
+    },
+    {
+      "date": "2026-03-23",
+      "name": "Pakistan Day"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2026-05-26",
+      "name": "Eid-ul-Adha"
+    },
+    {
+      "date": "2026-05-27",
+      "name": "Eid-ul-Adha"
+    },
+    {
+      "date": "2026-05-28",
+      "name": "Eid-ul-Adha; Youm-e-Takbeer"
+    },
+    {
+      "date": "2026-06-25",
+      "name": "Ashura"
+    },
+    {
+      "date": "2026-06-26",
+      "name": "Ashura"
+    },
+    {
+      "date": "2026-08-14",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2026-08-26",
+      "name": "Eid Milad-un-Nabi"
+    },
+    {
+      "date": "2026-11-09",
+      "name": "Iqbal Day"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Quaid-e-Azam Day"
+    }
+  ]
+}

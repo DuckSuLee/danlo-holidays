@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "NE",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Jour de l'An"
+    },
+    {
+      "date": "2027-03-06",
+      "name": "Laylat al-Qadr (estimé)"
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Korité (estimé)"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2027-04-24",
+      "name": "Fête nationale de la Concorde"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Journée internationale du travail"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Tabaski (estimé)"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Lendemain de la Tabaski (estimé)"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "Jour de l'An musulman (estimé)"
+    },
+    {
+      "date": "2027-06-07",
+      "name": "Jour de l'An musulman (observé, estimé)"
+    },
+    {
+      "date": "2027-07-26",
+      "name": "Anniversaire du coup d'État du CNSP"
+    },
+    {
+      "date": "2027-08-03",
+      "name": "L'anniversaire de la proclamation de l'indépendance"
+    },
+    {
+      "date": "2027-08-14",
+      "name": "Mouloud (estimé)"
+    },
+    {
+      "date": "2027-12-18",
+      "name": "Fête nationale"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Noël"
+    }
+  ]
+}

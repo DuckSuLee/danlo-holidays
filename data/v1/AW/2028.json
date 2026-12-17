@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AW",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Aña Nobo"
+    },
+    {
+      "date": "2028-01-25",
+      "name": "Dia di Betico"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Dialuna prome cu diaranson di shinish"
+    },
+    {
+      "date": "2028-03-18",
+      "name": "Dia di Himno y Bandera"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Bierna Santo"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Di dos dia di Pasco di Resureccion"
+    },
+    {
+      "date": "2028-04-27",
+      "name": "Dia di Rey"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Dia di Obrero"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Dia di Asuncion"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Pasco di Nacemento"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Di dos dia di Pasco di Nacemento"
+    }
+  ]
+}

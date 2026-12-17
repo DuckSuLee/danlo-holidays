@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SO",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Maalinta Sannadka Cusub"
+    },
+    {
+      "date": "2027-01-05",
+      "name": "Isra iyo Micraaj (la qiyaasay)"
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Ciidul Fitri (la qiyaasay)"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Maalinta Shaqaalaha"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Ciidul Adxa (la qiyaasay)"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "Sannadka Cusub ee Hijriga (la qiyaasay)"
+    },
+    {
+      "date": "2027-06-15",
+      "name": "Caashuuraa (la qiyaasay)"
+    },
+    {
+      "date": "2027-06-26",
+      "name": "Maalinta Xorriyadda"
+    },
+    {
+      "date": "2027-07-01",
+      "name": "Maalinta Jamhuuriyadda"
+    },
+    {
+      "date": "2027-08-14",
+      "name": "Mowliidka Nebiga (la qiyaasay)"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Isra iyo Micraaj (la qiyaasay)"
+    }
+  ]
+}

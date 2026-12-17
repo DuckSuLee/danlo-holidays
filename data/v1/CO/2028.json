@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CO",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-01-10",
+      "name": "Día de los Reyes Magos (observado)"
+    },
+    {
+      "date": "2028-03-20",
+      "name": "Día de San José (observado)"
+    },
+    {
+      "date": "2028-04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2028-05-29",
+      "name": "Ascensión del señor (observado)"
+    },
+    {
+      "date": "2028-06-19",
+      "name": "Corpus Christi (observado)"
+    },
+    {
+      "date": "2028-06-26",
+      "name": "Sagrado Corazón (observado)"
+    },
+    {
+      "date": "2028-07-03",
+      "name": "San Pedro y San Pablo (observado)"
+    },
+    {
+      "date": "2028-07-10",
+      "name": "Día de Nuestra Señora del Rosario de Chiquinquirá (observado)"
+    },
+    {
+      "date": "2028-07-20",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2028-08-07",
+      "name": "Batalla de Boyacá"
+    },
+    {
+      "date": "2028-08-21",
+      "name": "La Asunción (observado)"
+    },
+    {
+      "date": "2028-10-16",
+      "name": "Día de la Raza (observado)"
+    },
+    {
+      "date": "2028-11-06",
+      "name": "Día de Todos los Santos (observado)"
+    },
+    {
+      "date": "2028-11-13",
+      "name": "Independencia de Cartagena (observado)"
+    },
+    {
+      "date": "2028-12-08",
+      "name": "La Inmaculada Concepción"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

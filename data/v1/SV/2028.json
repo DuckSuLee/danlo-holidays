@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SV",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2028-04-15",
+      "name": "Sábado Santo"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2028-05-10",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "2028-06-17",
+      "name": "Día del Padre"
+    },
+    {
+      "date": "2028-08-06",
+      "name": "Celebración del Divino Salvador del Mundo"
+    },
+    {
+      "date": "2028-09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2028-11-02",
+      "name": "Día de los Difuntos"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

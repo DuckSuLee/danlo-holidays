@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CX",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2025-01-26",
+      "name": "Australia Day"
+    },
+    {
+      "date": "2025-01-27",
+      "name": "Australia Day (observed)"
+    },
+    {
+      "date": "2025-01-29",
+      "name": "Chinese New Year"
+    },
+    {
+      "date": "2025-01-30",
+      "name": "Chinese New Year"
+    },
+    {
+      "date": "2025-03-24",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Hari Raya Puasa"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2025-04-25",
+      "name": "ANZAC Day"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Hari Raya Haji (observed)"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Hari Raya Haji"
+    },
+    {
+      "date": "2025-10-06",
+      "name": "Territory Day"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Boxing Day"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GT",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2027-03-25",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "Sábado Santo"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2027-06-28",
+      "name": "Día del Ejército"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Día de la Asunción"
+    },
+    {
+      "date": "2027-09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2027-10-20",
+      "name": "Día de la Revolución"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "Día de Todos los Santos"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Día de Navidad"
+    }
+  ]
+}

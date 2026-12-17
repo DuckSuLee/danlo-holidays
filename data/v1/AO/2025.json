@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AO",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Dia do Ano Novo"
+    },
+    {
+      "date": "2025-02-03",
+      "name": "Dia do Início da Luta Armada de Libertação Nacional (ponte)"
+    },
+    {
+      "date": "2025-02-04",
+      "name": "Dia do Início da Luta Armada de Libertação Nacional"
+    },
+    {
+      "date": "2025-03-03",
+      "name": "Dia do Carnaval (ponte)"
+    },
+    {
+      "date": "2025-03-04",
+      "name": "Dia do Carnaval"
+    },
+    {
+      "date": "2025-03-08",
+      "name": "Dia Internacional da Mulher"
+    },
+    {
+      "date": "2025-03-23",
+      "name": "Dia da Libertação da África Austral"
+    },
+    {
+      "date": "2025-04-04",
+      "name": "Dia da Paz e Reconciliação Nacional"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Dia Internacional do Trabalhador"
+    },
+    {
+      "date": "2025-05-02",
+      "name": "Dia Internacional do Trabalhador (ponte)"
+    },
+    {
+      "date": "2025-09-17",
+      "name": "Dia do Fundador da Nação e do Herói Nacional"
+    },
+    {
+      "date": "2025-11-02",
+      "name": "Dia dos Finados"
+    },
+    {
+      "date": "2025-11-10",
+      "name": "Dia da Independência Nacional (ponte)"
+    },
+    {
+      "date": "2025-11-11",
+      "name": "Dia da Independência Nacional"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Dia de Natal e da Família"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Dia de Natal e da Família (ponte)"
+    }
+  ]
+}

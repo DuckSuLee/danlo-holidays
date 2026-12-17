@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SO",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Maalinta Sannadka Cusub"
+    },
+    {
+      "date": "2025-01-27",
+      "name": "Isra iyo Micraaj (la qiyaasay)"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "Ciidul Fitri (la qiyaasay)"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Maalinta Shaqaalaha"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Ciidul Adxa (la qiyaasay)"
+    },
+    {
+      "date": "2025-06-26",
+      "name": "Maalinta Xorriyadda; Sannadka Cusub ee Hijriga (la qiyaasay)"
+    },
+    {
+      "date": "2025-07-01",
+      "name": "Maalinta Jamhuuriyadda"
+    },
+    {
+      "date": "2025-07-05",
+      "name": "Caashuuraa (la qiyaasay)"
+    },
+    {
+      "date": "2025-09-04",
+      "name": "Mowliidka Nebiga (la qiyaasay)"
+    }
+  ]
+}

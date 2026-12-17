@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CL",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2025-04-19",
+      "name": "Sábado Santo"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Día Nacional del Trabajo"
+    },
+    {
+      "date": "2025-05-21",
+      "name": "Día de las Glorias Navales"
+    },
+    {
+      "date": "2025-06-20",
+      "name": "Día Nacional de los Pueblos Indígenas"
+    },
+    {
+      "date": "2025-06-29",
+      "name": "San Pedro y San Pablo"
+    },
+    {
+      "date": "2025-07-16",
+      "name": "Virgen del Carmen"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Asunción de la Virgen"
+    },
+    {
+      "date": "2025-09-18",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2025-09-19",
+      "name": "Día de las Glorias del Ejército"
+    },
+    {
+      "date": "2025-10-12",
+      "name": "Día del Encuentro de dos Mundos"
+    },
+    {
+      "date": "2025-10-31",
+      "name": "Día Nacional de las Iglesias Evangélicas y Protestantes"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "Día de Todos los Santos"
+    },
+    {
+      "date": "2025-12-08",
+      "name": "La Inmaculada Concepción"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SR",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Nieuwjaarsdag"
+    },
+    {
+      "date": "2025-01-29",
+      "name": "Chinees Nieuwjaar"
+    },
+    {
+      "date": "2025-03-14",
+      "name": "Holi-Phagwa"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Ied-Ul-Fitre"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Goede vrijdag"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Tweede paasdag"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Dag van de Arbeid"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Ied-Ul-Adha"
+    },
+    {
+      "date": "2025-07-01",
+      "name": "Dag der Vrijheden"
+    },
+    {
+      "date": "2025-08-09",
+      "name": "Dag der Inheemsen"
+    },
+    {
+      "date": "2025-10-10",
+      "name": "Dag der Marrons"
+    },
+    {
+      "date": "2025-10-20",
+      "name": "Divali"
+    },
+    {
+      "date": "2025-11-25",
+      "name": "Onafhankelijkheidsdag"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Eerste kerstdag"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Tweede kerstdag"
+    }
+  ]
+}

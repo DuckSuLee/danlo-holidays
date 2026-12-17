@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "LI",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Neujahr"
+    },
+    {
+      "date": "2027-01-06",
+      "name": "Heilige Drei Könige"
+    },
+    {
+      "date": "2027-02-02",
+      "name": "Mariä Lichtmess"
+    },
+    {
+      "date": "2027-03-19",
+      "name": "Josefstag"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Ostersonntag"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Ostermontag"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Tag der Arbeit"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Auffahrt"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Pfingstsonntag"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Pfingstmontag"
+    },
+    {
+      "date": "2027-05-27",
+      "name": "Fronleichnam"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Staatsfeiertag"
+    },
+    {
+      "date": "2027-09-08",
+      "name": "Mariä Geburt"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "Allerheiligen"
+    },
+    {
+      "date": "2027-12-08",
+      "name": "Mariä Empfängnis"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Weihnachten"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Stephanstag"
+    }
+  ]
+}

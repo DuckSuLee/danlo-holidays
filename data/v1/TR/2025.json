@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TR",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Yılbaşı"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "Ramazan Bayramı"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Ramazan Bayramı"
+    },
+    {
+      "date": "2025-04-01",
+      "name": "Ramazan Bayramı"
+    },
+    {
+      "date": "2025-04-23",
+      "name": "Ulusal Egemenlik ve Çocuk Bayramı"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Emek ve Dayanışma Günü"
+    },
+    {
+      "date": "2025-05-19",
+      "name": "Atatürk'ü Anma, Gençlik ve Spor Bayramı"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Kurban Bayramı"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Kurban Bayramı"
+    },
+    {
+      "date": "2025-06-08",
+      "name": "Kurban Bayramı"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Kurban Bayramı"
+    },
+    {
+      "date": "2025-07-15",
+      "name": "Demokrasi ve Millî Birlik Günü"
+    },
+    {
+      "date": "2025-08-30",
+      "name": "Zafer Bayramı"
+    },
+    {
+      "date": "2025-10-29",
+      "name": "Cumhuriyet Bayramı"
+    }
+  ]
+}

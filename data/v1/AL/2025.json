@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AL",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Festat e Vitit të Ri"
+    },
+    {
+      "date": "2025-01-02",
+      "name": "Festat e Vitit të Ri"
+    },
+    {
+      "date": "2025-03-14",
+      "name": "Dita e Verës"
+    },
+    {
+      "date": "2025-03-22",
+      "name": "Dita e Nevruzit"
+    },
+    {
+      "date": "2025-03-24",
+      "name": "Dita e Nevruzit (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "Dita e Bajramit të Madh"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Dita e Bajramit të Madh (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "E diela e Pashkëve Katolike; E diela e Pashkëve Ortodokse"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "E diela e Pashkëve Katolike (ditë pushimi e shtyrë); E diela e Pashkëve Ortodokse (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Dita Ndërkombëtare e Punëtorëve"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Dita e Kurban Bajramit"
+    },
+    {
+      "date": "2025-09-05",
+      "name": "Dita e Shenjtërimit të Shenjt Terezës"
+    },
+    {
+      "date": "2025-11-22",
+      "name": "Dita e Alfabetit"
+    },
+    {
+      "date": "2025-11-24",
+      "name": "Dita e Alfabetit (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2025-11-28",
+      "name": "Dita Flamurit dhe e Pavarësisë"
+    },
+    {
+      "date": "2025-11-29",
+      "name": "Dita e Çlirimit"
+    },
+    {
+      "date": "2025-12-01",
+      "name": "Dita e Çlirimit (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2025-12-08",
+      "name": "Dita Kombëtare e Rinisë"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Krishtlindjet"
+    }
+  ]
+}

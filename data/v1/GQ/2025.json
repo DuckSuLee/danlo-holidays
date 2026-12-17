@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GQ",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2025-03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "2025-04-17",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "2025-05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "2025-06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "2025-06-19",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "2025-08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "2025-08-04",
+      "name": "Día de las Fuerzas Armadas (observado)"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "2025-10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "2025-10-13",
+      "name": "Día de la Independencia Nacional (observado)"
+    },
+    {
+      "date": "2025-12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Día de Navidad"
+    }
+  ]
+}

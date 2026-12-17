@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CD",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Nouvel an"
+    },
+    {
+      "date": "2025-01-04",
+      "name": "Martyrs de l'indépendance"
+    },
+    {
+      "date": "2025-01-16",
+      "name": "Journée du héros national Laurent Désiré Kabila"
+    },
+    {
+      "date": "2025-01-17",
+      "name": "Journée du héros national Patrice Emery Lumumba"
+    },
+    {
+      "date": "2025-04-05",
+      "name": "Journée du combat de Simon Kimbangu et de la conscience africaine (observé)"
+    },
+    {
+      "date": "2025-04-06",
+      "name": "Journée du combat de Simon Kimbangu et de la conscience africaine"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "2025-05-17",
+      "name": "Journée de la Révolution et des Forces Armées"
+    },
+    {
+      "date": "2025-06-30",
+      "name": "Journée de l'indépendance"
+    },
+    {
+      "date": "2025-08-01",
+      "name": "Fête des parents"
+    },
+    {
+      "date": "2025-08-02",
+      "name": "Journée commémorative du génocide Congolais"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Noël"
+    }
+  ]
+}

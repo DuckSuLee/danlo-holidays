@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MY",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-29",
+      "name": "Tahun Baharu Cina"
+    },
+    {
+      "date": "2025-01-30",
+      "name": "Tahun Baharu Cina (Hari Kedua)"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Hari Raya Puasa"
+    },
+    {
+      "date": "2025-04-01",
+      "name": "Hari Raya Puasa (Hari Kedua)"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Hari Pekerja"
+    },
+    {
+      "date": "2025-05-12",
+      "name": "Hari Wesak"
+    },
+    {
+      "date": "2025-06-02",
+      "name": "Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Hari Raya Qurban"
+    },
+    {
+      "date": "2025-06-27",
+      "name": "Awal Muharam"
+    },
+    {
+      "date": "2025-08-31",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "2025-09-01",
+      "name": "Cuti Hari Kebangsaan"
+    },
+    {
+      "date": "2025-09-05",
+      "name": "Hari Keputeraan Nabi Muhammad S.A.W."
+    },
+    {
+      "date": "2025-09-15",
+      "name": "Cuti Peristiwa"
+    },
+    {
+      "date": "2025-09-16",
+      "name": "Hari Malaysia"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Hari Krismas"
+    }
+  ]
+}

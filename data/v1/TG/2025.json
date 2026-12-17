@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TG",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2025-03-01",
+      "name": "Ramadan"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2025-04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "2025-05-29",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Tabaski"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "2025-06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Noël"
+    }
+  ]
+}

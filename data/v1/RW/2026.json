@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "RW",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Ubunani"
+    },
+    {
+      "date": "2026-01-02",
+      "name": "Umunsi ukurikira Ubunani"
+    },
+    {
+      "date": "2026-02-01",
+      "name": "Umunsi w'Intwari"
+    },
+    {
+      "date": "2026-02-02",
+      "name": "Umunsi w'Intwari (yizihijwe)"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Eid El Fitr (yagereranijwe)"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Umunsi wa Gatanu Mutagatifu"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Ku wa mbere wa Pasika"
+    },
+    {
+      "date": "2026-04-07",
+      "name": "Umunsi wo Kwibuka Jenoside yakorewe Abatutsi mu 1994"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Umunsi Mukuru w'Umurimo"
+    },
+    {
+      "date": "2026-05-27",
+      "name": "Eid al-Adha (yagereranijwe)"
+    },
+    {
+      "date": "2026-07-01",
+      "name": "Umunsi w'Ubwigenge"
+    },
+    {
+      "date": "2026-07-04",
+      "name": "Umunsi wo Kwibohora"
+    },
+    {
+      "date": "2026-07-06",
+      "name": "Umunsi wo Kwibohora (yizihijwe)"
+    },
+    {
+      "date": "2026-08-07",
+      "name": "Umunsi w'Umuganura"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Ijyanwa mu Ijuru rya Bikiramariya"
+    },
+    {
+      "date": "2026-08-17",
+      "name": "Ijyanwa mu Ijuru rya Bikiramariya (yizihijwe)"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Noheli"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Umunsi ukurikira Noheli"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Umunsi ukurikira Noheli (yizihijwe)"
+    }
+  ]
+}

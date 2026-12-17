@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BI",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2026-02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Aid-El-Fithr (estimé)"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "2026-05-27",
+      "name": "Aid-El-Adha (estimé)"
+    },
+    {
+      "date": "2026-06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "2026-07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2026-10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "2026-10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "2026-11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "2026-11-02",
+      "name": "Toussaint (observé)"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Noël"
+    }
+  ]
+}

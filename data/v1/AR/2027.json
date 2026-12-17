@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AR",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "2027-02-09",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "2027-03-24",
+      "name": "Día Nacional de la Memoria por la Verdad y la Justicia"
+    },
+    {
+      "date": "2027-03-25",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2027-04-02",
+      "name": "Día del Veterano y de los Caidos en la Guerra de Malvinas"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2027-05-25",
+      "name": "Día de la Revolución de Mayo"
+    },
+    {
+      "date": "2027-06-20",
+      "name": "Paso a la Inmortalidad del General Don Manuel Belgrano"
+    },
+    {
+      "date": "2027-06-21",
+      "name": "Paso a la Inmortalidad del General Don Martín Miguel de Güemes"
+    },
+    {
+      "date": "2027-07-09",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Paso a la Inmortalidad del General Don José de San Martín"
+    },
+    {
+      "date": "2027-10-11",
+      "name": "Día del Respeto a la Diversidad Cultural"
+    },
+    {
+      "date": "2027-11-20",
+      "name": "Día de la Soberanía Nacional"
+    },
+    {
+      "date": "2027-12-08",
+      "name": "Inmaculada Concepción de María"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

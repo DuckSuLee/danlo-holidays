@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AR",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "2028-02-29",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "2028-03-24",
+      "name": "Día Nacional de la Memoria por la Verdad y la Justicia"
+    },
+    {
+      "date": "2028-04-02",
+      "name": "Día del Veterano y de los Caidos en la Guerra de Malvinas"
+    },
+    {
+      "date": "2028-04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Día de la Revolución de Mayo"
+    },
+    {
+      "date": "2028-06-17",
+      "name": "Paso a la Inmortalidad del General Don Martín Miguel de Güemes"
+    },
+    {
+      "date": "2028-06-20",
+      "name": "Paso a la Inmortalidad del General Don Manuel Belgrano"
+    },
+    {
+      "date": "2028-07-09",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2028-08-21",
+      "name": "Paso a la Inmortalidad del General Don José de San Martín"
+    },
+    {
+      "date": "2028-10-16",
+      "name": "Día del Respeto a la Diversidad Cultural"
+    },
+    {
+      "date": "2028-11-20",
+      "name": "Día de la Soberanía Nacional"
+    },
+    {
+      "date": "2028-12-08",
+      "name": "Inmaculada Concepción de María"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

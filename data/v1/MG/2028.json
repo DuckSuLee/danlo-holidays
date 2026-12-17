@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MG",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Taom-baovao"
+    },
+    {
+      "date": "2028-03-08",
+      "name": "Fetin'ny vehivavy"
+    },
+    {
+      "date": "2028-03-29",
+      "name": "Fetin'ny mahery fo"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "Fetin'ny paska"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Alatsinain'ny paska"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Fetin'ny asa"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Fiakaran'ny Jesosy kristy tany an-danitra"
+    },
+    {
+      "date": "2028-05-28",
+      "name": "Fetin'ny reny"
+    },
+    {
+      "date": "2028-06-04",
+      "name": "Pentekosta"
+    },
+    {
+      "date": "2028-06-05",
+      "name": "Alatsinain'ny pentekosta"
+    },
+    {
+      "date": "2028-06-18",
+      "name": "Fetin'ny ray"
+    },
+    {
+      "date": "2028-06-26",
+      "name": "Fetin'ny fahaleovantena"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Fiakaran'ny Masina Maria tany an-danitra"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Fetin'ny olo-masina"
+    },
+    {
+      "date": "2028-12-11",
+      "name": "Fetin'ny Repoblika"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Fetin'ny noely"
+    }
+  ]
+}

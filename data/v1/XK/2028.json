@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "XK",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Viti i Ri"
+    },
+    {
+      "date": "2028-01-02",
+      "name": "Viti i Ri"
+    },
+    {
+      "date": "2028-01-03",
+      "name": "Viti i Ri (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2028-01-04",
+      "name": "Viti i Ri (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2028-01-07",
+      "name": "Krishtlindjet Ortodokse"
+    },
+    {
+      "date": "2028-02-17",
+      "name": "Dita e Pavarësisë së Republikës së Kosovës"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Bajrami i Madh, dita e parë (e vlerësuar)"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Bajrami i Madh, dita e parë (ditë pushimi e shtyrë, e vlerësuar)"
+    },
+    {
+      "date": "2028-04-09",
+      "name": "Dita e Kushtetutës së Republikës së Kosovës"
+    },
+    {
+      "date": "2028-04-10",
+      "name": "Dita e Kushtetutës së Republikës së Kosovës (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "Pashkët Katolike; Pashkët Ortodokse"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Pashkët Katolike (ditë pushimi e shtyrë); Pashkët Ortodokse (ditë pushimi e shtyrë)"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Dita Ndërkombëtare e Punës"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Bajrami i Vogël, dita e parë (e vlerësuar)"
+    },
+    {
+      "date": "2028-05-09",
+      "name": "Dita e Evropës"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Krishtlindjet Katolike"
+    }
+  ]
+}

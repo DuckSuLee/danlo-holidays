@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "NO",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Første nyttårsdag"
+    },
+    {
+      "date": "2026-04-02",
+      "name": "Skjærtorsdag"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Langfredag"
+    },
+    {
+      "date": "2026-04-05",
+      "name": "Første påskedag"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Andre påskedag"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Arbeidernes dag"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "Kristi himmelfartsdag"
+    },
+    {
+      "date": "2026-05-17",
+      "name": "Grunnlovsdag"
+    },
+    {
+      "date": "2026-05-24",
+      "name": "Første pinsedag"
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Andre pinsedag"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Første juledag"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Andre juledag"
+    }
+  ]
+}

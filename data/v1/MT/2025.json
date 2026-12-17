@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MT",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "L-Ewwel tas-Sena"
+    },
+    {
+      "date": "2025-02-10",
+      "name": "Il-Festa tan-Nawfraġju ta' San Pawl"
+    },
+    {
+      "date": "2025-03-19",
+      "name": "Il-Festa ta' San Ġużepp"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Jum il-Ħelsien"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Il-Ġimgħa l-Kbira"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Jum il-Ħaddiem"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Sette Giugno"
+    },
+    {
+      "date": "2025-06-29",
+      "name": "Il-Festa ta' San Pietru u San Pawl"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Il-Festa ta' Santa Marija"
+    },
+    {
+      "date": "2025-09-08",
+      "name": "Jum il-Vitorja"
+    },
+    {
+      "date": "2025-09-21",
+      "name": "Jum l-Indipendenza"
+    },
+    {
+      "date": "2025-12-08",
+      "name": "Il-Festa tal-Immakulata Kunċizzjoni"
+    },
+    {
+      "date": "2025-12-13",
+      "name": "Jum ir-Repubblika"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Il-Milied"
+    }
+  ]
+}

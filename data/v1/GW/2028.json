@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GW",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "2028-01-20",
+      "name": "Dia dos Heróis Nacionais"
+    },
+    {
+      "date": "2028-01-23",
+      "name": "Dia do Início da Luta Armada"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "Korité (prevista)"
+    },
+    {
+      "date": "2028-03-08",
+      "name": "Dia Internacional da Mulher"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "Páscoa"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Tabaski (prevista)"
+    },
+    {
+      "date": "2028-08-03",
+      "name": "Dia de Pidjiguiti"
+    },
+    {
+      "date": "2028-09-24",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Dia de Natal"
+    }
+  ]
+}

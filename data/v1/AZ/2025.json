@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AZ",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Yeni il bayramı"
+    },
+    {
+      "date": "2025-01-02",
+      "name": "Yeni il bayramı"
+    },
+    {
+      "date": "2025-01-03",
+      "name": "İstirahət günü (29.12.2024 ilə əvəz edilmişdir)"
+    },
+    {
+      "date": "2025-01-20",
+      "name": "Ümumxalq hüzn günü"
+    },
+    {
+      "date": "2025-01-29",
+      "name": "Bələdiyyə seçkiləri"
+    },
+    {
+      "date": "2025-03-08",
+      "name": "Qadınlar günü"
+    },
+    {
+      "date": "2025-03-20",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2025-03-21",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2025-03-22",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2025-03-23",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2025-03-24",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2025-03-25",
+      "name": "Novruz bayramı (müşahidə olunur)"
+    },
+    {
+      "date": "2025-03-26",
+      "name": "Novruz bayramı (müşahidə olunur)"
+    },
+    {
+      "date": "2025-03-27",
+      "name": "İstirahət günü (10.03.2025 ilə əvəz edilmişdir)"
+    },
+    {
+      "date": "2025-03-28",
+      "name": "İstirahət günü (01.04.2025 ilə əvəz edilmişdir)"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "Ramazan bayrami"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Ramazan bayrami"
+    },
+    {
+      "date": "2025-05-09",
+      "name": "Faşizm üzərində qələbə günü"
+    },
+    {
+      "date": "2025-05-28",
+      "name": "Müstəqillik Günü"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Qurban bayrami"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Qurban bayrami"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Qurban bayrami (müşahidə olunur)"
+    },
+    {
+      "date": "2025-06-15",
+      "name": "Azərbaycan xalqının milli qurtuluş günü"
+    },
+    {
+      "date": "2025-06-16",
+      "name": "Azərbaycan xalqının milli qurtuluş günü (müşahidə olunur)"
+    },
+    {
+      "date": "2025-06-26",
+      "name": "Azərbaycan Respublikasının Silahlı Qüvvələri günü"
+    },
+    {
+      "date": "2025-06-27",
+      "name": "İstirahət günü (21.06.2025 ilə əvəz edilmişdir)"
+    },
+    {
+      "date": "2025-11-08",
+      "name": "Zəfər Günü"
+    },
+    {
+      "date": "2025-11-09",
+      "name": "Azərbaycan Respublikasının Dövlət bayrağı günü"
+    },
+    {
+      "date": "2025-11-10",
+      "name": "Zəfər Günü (müşahidə olunur)"
+    },
+    {
+      "date": "2025-11-11",
+      "name": "Azərbaycan Respublikasının Dövlət bayrağı günü (müşahidə olunur)"
+    },
+    {
+      "date": "2025-12-31",
+      "name": "Dünya azərbaycanlılarının həmrəyliyi günü"
+    }
+  ]
+}

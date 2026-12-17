@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AR",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2025-03-03",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "2025-03-04",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "2025-03-24",
+      "name": "Día Nacional de la Memoria por la Verdad y la Justicia"
+    },
+    {
+      "date": "2025-04-02",
+      "name": "Día del Veterano y de los Caidos en la Guerra de Malvinas"
+    },
+    {
+      "date": "2025-04-17",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2025-05-02",
+      "name": "Feriado con fines turísticos"
+    },
+    {
+      "date": "2025-05-25",
+      "name": "Día de la Revolución de Mayo"
+    },
+    {
+      "date": "2025-06-16",
+      "name": "Paso a la Inmortalidad del General Don Martín Miguel de Güemes"
+    },
+    {
+      "date": "2025-06-20",
+      "name": "Paso a la Inmortalidad del General Don Manuel Belgrano"
+    },
+    {
+      "date": "2025-07-09",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Feriado con fines turísticos"
+    },
+    {
+      "date": "2025-08-17",
+      "name": "Paso a la Inmortalidad del General Don José de San Martín"
+    },
+    {
+      "date": "2025-10-12",
+      "name": "Día del Respeto a la Diversidad Cultural"
+    },
+    {
+      "date": "2025-11-21",
+      "name": "Feriado con fines turísticos"
+    },
+    {
+      "date": "2025-11-24",
+      "name": "Día de la Soberanía Nacional"
+    },
+    {
+      "date": "2025-12-08",
+      "name": "Inmaculada Concepción de María"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

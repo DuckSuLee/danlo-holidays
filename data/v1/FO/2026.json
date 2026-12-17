@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "FO",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Nýggjársdagur"
+    },
+    {
+      "date": "2026-04-02",
+      "name": "Skírhósdagur"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Langifríggjadagur"
+    },
+    {
+      "date": "2026-04-05",
+      "name": "Páskadagur"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Annar páskadagur"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Dýri biðidagur"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "Kristi himmalsferðardagur"
+    },
+    {
+      "date": "2026-05-24",
+      "name": "Hvítusunnudagur"
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Annar hvítusunnudagur"
+    },
+    {
+      "date": "2026-07-29",
+      "name": "Ólavsøkudagur"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Jólaaftan"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Jóladagur"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Annar jóladagur"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Nýggjársaftan"
+    }
+  ]
+}

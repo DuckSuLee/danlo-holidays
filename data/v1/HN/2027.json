@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "HN",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2027-03-25",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "Sábado de Gloria"
+    },
+    {
+      "date": "2027-04-14",
+      "name": "Día de las Américas"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2027-09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2027-10-06",
+      "name": "Semana Morazánica"
+    },
+    {
+      "date": "2027-10-07",
+      "name": "Semana Morazánica"
+    },
+    {
+      "date": "2027-10-08",
+      "name": "Semana Morazánica"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AX",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Uudenvuodenpäivä"
+    },
+    {
+      "date": "2025-01-06",
+      "name": "Loppiainen"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Pitkäperjantai"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Pääsiäispäivä"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Toinen pääsiäispäivä"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Vappu"
+    },
+    {
+      "date": "2025-05-29",
+      "name": "Helatorstai"
+    },
+    {
+      "date": "2025-06-08",
+      "name": "Helluntaipäivä"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Ahvenanmaan itsehallintopäivä"
+    },
+    {
+      "date": "2025-06-20",
+      "name": "Juhannusaatto"
+    },
+    {
+      "date": "2025-06-21",
+      "name": "Juhannuspäivä"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "Pyhäinpäivä"
+    },
+    {
+      "date": "2025-12-06",
+      "name": "Itsenäisyyspäivä"
+    },
+    {
+      "date": "2025-12-24",
+      "name": "Jouluaatto"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Joulupäivä"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Tapaninpäivä"
+    }
+  ]
+}

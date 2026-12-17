@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CL",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2028-04-15",
+      "name": "Sábado Santo"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Día Nacional del Trabajo"
+    },
+    {
+      "date": "2028-05-21",
+      "name": "Día de las Glorias Navales"
+    },
+    {
+      "date": "2028-06-20",
+      "name": "Día Nacional de los Pueblos Indígenas"
+    },
+    {
+      "date": "2028-06-26",
+      "name": "San Pedro y San Pablo"
+    },
+    {
+      "date": "2028-07-16",
+      "name": "Virgen del Carmen"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Asunción de la Virgen"
+    },
+    {
+      "date": "2028-09-18",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2028-09-19",
+      "name": "Día de las Glorias del Ejército"
+    },
+    {
+      "date": "2028-10-09",
+      "name": "Día del Encuentro de dos Mundos"
+    },
+    {
+      "date": "2028-10-27",
+      "name": "Día Nacional de las Iglesias Evangélicas y Protestantes"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Día de Todos los Santos"
+    },
+    {
+      "date": "2028-12-08",
+      "name": "La Inmaculada Concepción"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

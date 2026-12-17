@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "KM",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2025-01-27",
+      "name": "Miradj (estimé)"
+    },
+    {
+      "date": "2025-01-30",
+      "name": "Journée chômée partielle d'élection"
+    },
+    {
+      "date": "2025-03-18",
+      "name": "Journée Cheikh Al Maarouf"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "Id-El-Fitr (estimé)"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Id-El-Fitr (estimé)"
+    },
+    {
+      "date": "2025-04-01",
+      "name": "Id-El-Fitr (estimé)"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Fête internationale du Travail"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Id-El-Kabir (estimé)"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Id-El-Kabir (estimé)"
+    },
+    {
+      "date": "2025-06-26",
+      "name": "Premier jour de l'an musulman (estimé)"
+    },
+    {
+      "date": "2025-07-06",
+      "name": "Fête de l'Indépendance"
+    },
+    {
+      "date": "2025-09-04",
+      "name": "Jour de la Naissance du Prophète Muhammad (estimé)"
+    },
+    {
+      "date": "2025-11-12",
+      "name": "Journée Maoré"
+    }
+  ]
+}

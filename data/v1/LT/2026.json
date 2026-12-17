@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "LT",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Naujųjų metų diena"
+    },
+    {
+      "date": "2026-02-16",
+      "name": "Lietuvos valstybės atkūrimo diena"
+    },
+    {
+      "date": "2026-03-11",
+      "name": "Lietuvos nepriklausomybės atkūrimo diena"
+    },
+    {
+      "date": "2026-04-05",
+      "name": "Šv. Velykos"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Antroji šv. Velykų diena"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Tarptautinė darbo diena"
+    },
+    {
+      "date": "2026-05-03",
+      "name": "Motinos diena"
+    },
+    {
+      "date": "2026-06-07",
+      "name": "Tėvo diena"
+    },
+    {
+      "date": "2026-06-24",
+      "name": "Rasos ir Joninių diena"
+    },
+    {
+      "date": "2026-07-06",
+      "name": "Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) ir Tautiškos giesmės diena"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Žolinė (Švč. Mergelės Marijos ėmimo į dangų diena)"
+    },
+    {
+      "date": "2026-11-01",
+      "name": "Visų Šventųjų diena"
+    },
+    {
+      "date": "2026-11-02",
+      "name": "Mirusiųjų atminimo (Vėlinių) diena"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Kūčių diena"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Šv. Kalėdų pirma diena"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Šv. Kalėdų antra diena"
+    }
+  ]
+}

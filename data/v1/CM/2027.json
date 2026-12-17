@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CM",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2027-02-11",
+      "name": "Fête de la Jeunesse"
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Aïd el-Fitr (estimé)"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Vendredi saint"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Fête du Travail"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Ascension"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Aïd al-Adha (estimé)"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Aïd al-Adha (observé, estimé)"
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Fête nationale"
+    },
+    {
+      "date": "2027-08-14",
+      "name": "Naissance du Prophète Mouhammad (estimé)"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Assomption (observé)"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Noël"
+    }
+  ]
+}

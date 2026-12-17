@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CI",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "1er janvier"
+    },
+    {
+      "date": "2025-03-27",
+      "name": "Lendemain de la Nuit du Destin"
+    },
+    {
+      "date": "2025-03-30",
+      "name": "Fête de fin du Ramadan"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Lendemain de la Fête de fin du Ramadan"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "2025-05-29",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Fête de la Tabaski"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "2025-08-07",
+      "name": "Fête Nationale"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Fête de l'Assomption"
+    },
+    {
+      "date": "2025-09-04",
+      "name": "Lendemain de l'Anniversaire de la Naissance du Prophète Mahomet"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "Fête de la Toussaint"
+    },
+    {
+      "date": "2025-11-15",
+      "name": "Journée Nationale de la Paix"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Fête de Noël"
+    }
+  ]
+}

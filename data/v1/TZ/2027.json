@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TZ",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Mwaka Mpya"
+    },
+    {
+      "date": "2027-01-12",
+      "name": "Mapinduzi ya Zanzibar"
+    },
+    {
+      "date": "2027-03-10",
+      "name": "Eid El-Fitri (makisio)"
+    },
+    {
+      "date": "2027-03-11",
+      "name": "Eid El-Fitri (makisio)"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Ijumaa Kuu"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Jumatatu ya Pasaka"
+    },
+    {
+      "date": "2027-04-07",
+      "name": "Siku ya kumbukumbu ya Rais wa Kwanza wa Serikali ya Mapinduzi Zanzibar Sheikh Abeid Amani Karume"
+    },
+    {
+      "date": "2027-04-26",
+      "name": "Muungano wa Tanzania"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Sikukuu ya Wafanyakazi Ulimwenguni"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Eid El Hajj (makisio)"
+    },
+    {
+      "date": "2027-07-07",
+      "name": "Sabasaba"
+    },
+    {
+      "date": "2027-08-08",
+      "name": "Sikukuu ya Wakulima"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Maulidi (makisio)"
+    },
+    {
+      "date": "2027-10-14",
+      "name": "Kumbukumbu ya Mwalimu Nyerere na Kilele cha mbio za Mwenge"
+    },
+    {
+      "date": "2027-12-09",
+      "name": "Uhuru na Jamhuri"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Kuzaliwa Kristo"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Siku ya Kupeana Zawadi"
+    }
+  ]
+}

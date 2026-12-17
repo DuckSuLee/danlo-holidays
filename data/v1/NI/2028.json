@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "NI",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Día del Trabajo"
+    },
+    {
+      "date": "2028-05-30",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "2028-07-19",
+      "name": "Día de la Revolución"
+    },
+    {
+      "date": "2028-09-14",
+      "name": "Batalla de San Jacinto"
+    },
+    {
+      "date": "2028-09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "2028-12-08",
+      "name": "Concepción de María"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Navidad"
+    }
+  ]
+}

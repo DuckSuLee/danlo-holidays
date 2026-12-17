@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TG",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2028-01-28",
+      "name": "Ramadan (estimé)"
+    },
+    {
+      "date": "2028-02-26",
+      "name": "l'Aïd El-Fitr (estimé)"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2028-04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Tabaski (estimé)"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "2028-06-05",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "2028-06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Noël"
+    }
+  ]
+}

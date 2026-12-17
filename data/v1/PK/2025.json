@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "PK",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-02-05",
+      "name": "Kashmir Solidarity Day"
+    },
+    {
+      "date": "2025-03-23",
+      "name": "Pakistan Day"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Eid-ul-Fitr"
+    },
+    {
+      "date": "2025-04-01",
+      "name": "Eid-ul-Fitr"
+    },
+    {
+      "date": "2025-04-02",
+      "name": "Eid-ul-Fitr"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2025-05-28",
+      "name": "Youm-e-Takbeer"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Eid-ul-Adha"
+    },
+    {
+      "date": "2025-06-07",
+      "name": "Eid-ul-Adha"
+    },
+    {
+      "date": "2025-06-08",
+      "name": "Eid-ul-Adha"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Eid-ul-Adha"
+    },
+    {
+      "date": "2025-07-05",
+      "name": "Ashura"
+    },
+    {
+      "date": "2025-07-06",
+      "name": "Ashura"
+    },
+    {
+      "date": "2025-08-14",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2025-09-06",
+      "name": "Eid Milad-un-Nabi"
+    },
+    {
+      "date": "2025-11-09",
+      "name": "Iqbal Day"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Quaid-e-Azam Day"
+    }
+  ]
+}

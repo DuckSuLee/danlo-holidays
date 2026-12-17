@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "RW",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Ubunani"
+    },
+    {
+      "date": "2025-01-02",
+      "name": "Umunsi ukurikira Ubunani"
+    },
+    {
+      "date": "2025-02-01",
+      "name": "Umunsi w'Intwari"
+    },
+    {
+      "date": "2025-02-03",
+      "name": "Umunsi w'Intwari (yizihijwe)"
+    },
+    {
+      "date": "2025-03-31",
+      "name": "Eid El Fitr"
+    },
+    {
+      "date": "2025-04-07",
+      "name": "Umunsi wo Kwibuka Jenoside yakorewe Abatutsi mu 1994"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Umunsi wa Gatanu Mutagatifu"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Ku wa mbere wa Pasika"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Umunsi Mukuru w'Umurimo"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "2025-07-01",
+      "name": "Umunsi w'Ubwigenge"
+    },
+    {
+      "date": "2025-07-04",
+      "name": "Umunsi wo Kwibohora"
+    },
+    {
+      "date": "2025-08-01",
+      "name": "Umunsi w'Umuganura"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Ijyanwa mu Ijuru rya Bikiramariya"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Noheli"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Umunsi ukurikira Noheli"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MG",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Taom-baovao"
+    },
+    {
+      "date": "2025-03-08",
+      "name": "Fetin'ny vehivavy"
+    },
+    {
+      "date": "2025-03-29",
+      "name": "Fetin'ny mahery fo"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Fetin'ny paska"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Alatsinain'ny paska"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Fetin'ny asa"
+    },
+    {
+      "date": "2025-05-25",
+      "name": "Fetin'ny reny"
+    },
+    {
+      "date": "2025-05-29",
+      "name": "Fiakaran'ny Jesosy kristy tany an-danitra"
+    },
+    {
+      "date": "2025-06-08",
+      "name": "Pentekosta"
+    },
+    {
+      "date": "2025-06-09",
+      "name": "Alatsinain'ny pentekosta"
+    },
+    {
+      "date": "2025-06-15",
+      "name": "Fetin'ny ray"
+    },
+    {
+      "date": "2025-06-26",
+      "name": "Fetin'ny fahaleovantena"
+    },
+    {
+      "date": "2025-08-15",
+      "name": "Fiakaran'ny Masina Maria tany an-danitra"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "Fetin'ny olo-masina"
+    },
+    {
+      "date": "2025-12-11",
+      "name": "Fetin'ny Repoblika"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Fetin'ny noely"
+    }
+  ]
+}

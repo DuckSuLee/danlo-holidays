@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "VA",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Solennità di Maria Santissima Madre di Dio"
+    },
+    {
+      "date": "2026-01-06",
+      "name": "Epifania del Signore"
+    },
+    {
+      "date": "2026-02-11",
+      "name": "Anniversario della istituzione dello Stato della Città del Vaticano"
+    },
+    {
+      "date": "2026-03-19",
+      "name": "San Giuseppe"
+    },
+    {
+      "date": "2026-04-02",
+      "name": "Giovedì Santo"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Venerdì Santo"
+    },
+    {
+      "date": "2026-04-04",
+      "name": "Sabato Santo"
+    },
+    {
+      "date": "2026-04-05",
+      "name": "Pasqua di Resurrezione"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Lunedì dell'Angelo"
+    },
+    {
+      "date": "2026-04-07",
+      "name": "Martedì in Albis"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "San Giuseppe Artigiano"
+    },
+    {
+      "date": "2026-05-08",
+      "name": "Anniversario dell'Elezione del Santo Padre"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "Ascensione del Signore"
+    },
+    {
+      "date": "2026-05-24",
+      "name": "Solennità della Pentecoste"
+    },
+    {
+      "date": "2026-05-31",
+      "name": "Solennità della Santissima Trinità"
+    },
+    {
+      "date": "2026-06-04",
+      "name": "Corpus Domini"
+    },
+    {
+      "date": "2026-06-29",
+      "name": "Santi Pietro e Paolo"
+    },
+    {
+      "date": "2026-08-14",
+      "name": "Vigilia dell'Assunzione di Maria Santissima"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Assunzione di Maria Santissima"
+    },
+    {
+      "date": "2026-08-16",
+      "name": "Giorno Successivo all'Assunzione di Maria Santissima"
+    },
+    {
+      "date": "2026-09-17",
+      "name": "Onomastico del Santo Padre"
+    },
+    {
+      "date": "2026-11-01",
+      "name": "Tutti i Santi"
+    },
+    {
+      "date": "2026-11-02",
+      "name": "Tutti i Fedeli Defunti"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Immacolata Concezione"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Vigilia di Natale"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Natale"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Santo Stefano"
+    },
+    {
+      "date": "2026-12-27",
+      "name": "San Giovanni"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Ultimo giorno dell'anno"
+    }
+  ]
+}

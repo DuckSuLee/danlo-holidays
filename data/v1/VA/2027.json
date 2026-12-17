@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "VA",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Solennità di Maria Santissima Madre di Dio"
+    },
+    {
+      "date": "2027-01-06",
+      "name": "Epifania del Signore"
+    },
+    {
+      "date": "2027-02-11",
+      "name": "Anniversario della istituzione dello Stato della Città del Vaticano"
+    },
+    {
+      "date": "2027-03-19",
+      "name": "San Giuseppe"
+    },
+    {
+      "date": "2027-03-25",
+      "name": "Giovedì Santo"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Venerdì Santo"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "Sabato Santo"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Pasqua di Resurrezione"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Lunedì dell'Angelo"
+    },
+    {
+      "date": "2027-03-30",
+      "name": "Martedì in Albis"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "San Giuseppe Artigiano"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Ascensione del Signore"
+    },
+    {
+      "date": "2027-05-08",
+      "name": "Anniversario dell'Elezione del Santo Padre"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Solennità della Pentecoste"
+    },
+    {
+      "date": "2027-05-23",
+      "name": "Solennità della Santissima Trinità"
+    },
+    {
+      "date": "2027-05-27",
+      "name": "Corpus Domini"
+    },
+    {
+      "date": "2027-06-29",
+      "name": "Santi Pietro e Paolo"
+    },
+    {
+      "date": "2027-08-14",
+      "name": "Vigilia dell'Assunzione di Maria Santissima"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Assunzione di Maria Santissima"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Giorno Successivo all'Assunzione di Maria Santissima"
+    },
+    {
+      "date": "2027-09-17",
+      "name": "Onomastico del Santo Padre"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "Tutti i Santi"
+    },
+    {
+      "date": "2027-11-02",
+      "name": "Tutti i Fedeli Defunti"
+    },
+    {
+      "date": "2027-12-08",
+      "name": "Immacolata Concezione"
+    },
+    {
+      "date": "2027-12-24",
+      "name": "Vigilia di Natale"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Natale"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Santo Stefano"
+    },
+    {
+      "date": "2027-12-27",
+      "name": "San Giovanni"
+    },
+    {
+      "date": "2027-12-31",
+      "name": "Ultimo giorno dell'anno"
+    }
+  ]
+}

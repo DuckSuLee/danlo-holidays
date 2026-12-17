@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "HU",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Újév"
+    },
+    {
+      "date": "2028-03-15",
+      "name": "Nemzeti ünnep"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Nagypéntek"
+    },
+    {
+      "date": "2028-04-16",
+      "name": "Húsvét"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Húsvét Hétfő"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "A Munka ünnepe"
+    },
+    {
+      "date": "2028-06-04",
+      "name": "Pünkösd"
+    },
+    {
+      "date": "2028-06-05",
+      "name": "Pünkösdhétfő"
+    },
+    {
+      "date": "2028-08-20",
+      "name": "Az államalapítás ünnepe"
+    },
+    {
+      "date": "2028-10-23",
+      "name": "Nemzeti ünnep"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Mindenszentek"
+    },
+    {
+      "date": "2028-12-24",
+      "name": "Szenteste"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Karácsony"
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Karácsony másnapja"
+    }
+  ]
+}

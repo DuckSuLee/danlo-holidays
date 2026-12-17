@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "IS",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Nýársdagur"
+    },
+    {
+      "date": "2027-03-25",
+      "name": "Skírdagur"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Föstudagurinn langi"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Páskadagur"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Annar í páskum"
+    },
+    {
+      "date": "2027-04-22",
+      "name": "Sumardagurinn fyrsti"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Verkalýðsdagurinn"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Uppstigningardagur"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Hvítasunnudagur"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Annar í hvítasunnu"
+    },
+    {
+      "date": "2027-06-17",
+      "name": "Þjóðhátíðardagurinn"
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Frídagur verslunarmanna"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Jóladagur"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Annar í jólum"
+    }
+  ]
+}

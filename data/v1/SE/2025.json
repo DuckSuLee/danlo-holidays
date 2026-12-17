@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SE",
+  "year": 2025,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "Nyårsdagen"
+    },
+    {
+      "date": "2025-01-06",
+      "name": "Trettondedag jul"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Långfredagen"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Påskdagen"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Annandag påsk"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Första maj"
+    },
+    {
+      "date": "2025-05-29",
+      "name": "Kristi himmelsfärdsdag"
+    },
+    {
+      "date": "2025-06-06",
+      "name": "Nationaldagen"
+    },
+    {
+      "date": "2025-06-08",
+      "name": "Pingstdagen"
+    },
+    {
+      "date": "2025-06-21",
+      "name": "Midsommardagen"
+    },
+    {
+      "date": "2025-11-01",
+      "name": "Alla helgons dag"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Juldagen"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Annandag jul"
+    }
+  ]
+}

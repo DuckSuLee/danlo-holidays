@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CF",
+  "year": 2026,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Aïd al-Fitr (estimé)"
+    },
+    {
+      "date": "2026-03-29",
+      "name": "Journée Barthélemy Boganda"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Fête du Travail"
+    },
+    {
+      "date": "2026-05-14",
+      "name": "Ascension"
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "2026-05-27",
+      "name": "Aïd al-Adha (estimé)"
+    },
+    {
+      "date": "2026-06-30",
+      "name": "Journée de prière générale"
+    },
+    {
+      "date": "2026-08-13",
+      "name": "Jour de l'indépendance"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "2026-11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "2026-12-01",
+      "name": "Fête nationale"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Jour de Noël"
+    }
+  ]
+}

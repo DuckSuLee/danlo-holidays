@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "ES",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "2028-01-06",
+      "name": "Epifanía del Señor"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Fiesta del Trabajo"
+    },
+    {
+      "date": "2028-08-15",
+      "name": "Asunción de la Virgen"
+    },
+    {
+      "date": "2028-10-12",
+      "name": "Fiesta Nacional de España"
+    },
+    {
+      "date": "2028-11-01",
+      "name": "Todos los Santos"
+    },
+    {
+      "date": "2028-12-06",
+      "name": "Día de la Constitución Española"
+    },
+    {
+      "date": "2028-12-08",
+      "name": "Inmaculada Concepción"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Natividad del Señor"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AZ",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Yeni il bayramı"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Yeni il bayramı"
+    },
+    {
+      "date": "2027-01-04",
+      "name": "Yeni il bayramı (müşahidə olunur)"
+    },
+    {
+      "date": "2027-01-20",
+      "name": "Ümumxalq hüzn günü"
+    },
+    {
+      "date": "2027-03-08",
+      "name": "Qadınlar günü"
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Ramazan bayrami (təxmini)"
+    },
+    {
+      "date": "2027-03-10",
+      "name": "Ramazan bayrami (təxmini)"
+    },
+    {
+      "date": "2027-03-20",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2027-03-23",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2027-03-24",
+      "name": "Novruz bayramı"
+    },
+    {
+      "date": "2027-03-25",
+      "name": "Novruz bayramı (müşahidə olunur)"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Novruz bayramı (müşahidə olunur)"
+    },
+    {
+      "date": "2027-05-09",
+      "name": "Faşizm üzərində qələbə günü"
+    },
+    {
+      "date": "2027-05-10",
+      "name": "Faşizm üzərində qələbə günü (müşahidə olunur)"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Qurban bayrami (təxmini)"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Qurban bayrami (təxmini)"
+    },
+    {
+      "date": "2027-05-18",
+      "name": "Qurban bayrami (müşahidə olunur, təxmini)"
+    },
+    {
+      "date": "2027-05-28",
+      "name": "Müstəqillik Günü"
+    },
+    {
+      "date": "2027-06-15",
+      "name": "Azərbaycan xalqının milli qurtuluş günü"
+    },
+    {
+      "date": "2027-06-26",
+      "name": "Azərbaycan Respublikasının Silahlı Qüvvələri günü"
+    },
+    {
+      "date": "2027-06-28",
+      "name": "Azərbaycan Respublikasının Silahlı Qüvvələri günü (müşahidə olunur)"
+    },
+    {
+      "date": "2027-11-08",
+      "name": "Zəfər Günü"
+    },
+    {
+      "date": "2027-11-09",
+      "name": "Azərbaycan Respublikasının Dövlət bayrağı günü"
+    },
+    {
+      "date": "2027-12-31",
+      "name": "Dünya azərbaycanlılarının həmrəyliyi günü"
+    }
+  ]
+}

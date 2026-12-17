@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SG",
+  "year": 2028,
+  "holidays": [
+    {
+      "date": "2028-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2028-01-26",
+      "name": "Chinese New Year (estimated)"
+    },
+    {
+      "date": "2028-01-27",
+      "name": "Chinese New Year (estimated)"
+    },
+    {
+      "date": "2028-02-27",
+      "name": "Hari Raya Puasa (estimated)"
+    },
+    {
+      "date": "2028-02-28",
+      "name": "Hari Raya Puasa (observed, estimated)"
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2028-05-05",
+      "name": "Hari Raya Haji (estimated)"
+    },
+    {
+      "date": "2028-05-09",
+      "name": "Vesak Day (estimated)"
+    },
+    {
+      "date": "2028-08-09",
+      "name": "National Day"
+    },
+    {
+      "date": "2028-11-15",
+      "name": "Deepavali"
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}
