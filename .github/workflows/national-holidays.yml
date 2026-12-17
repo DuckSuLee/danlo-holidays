@@ -1,0 +1,94 @@
+name: Generate and validate national holidays
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * 1'
+  pull_request:
+    paths:
+      - '.github/workflows/national-holidays.yml'
+      - 'tools/holidays/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: national-holidays-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      reference-year: ${{ steps.generate.outputs.reference-year }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install generation dependency
+        run: python -m pip install --index-url https://pypi.org/simple --upgrade 'holidays>=0.85,<1'
+      - name: Generate and verify JSON
+        id: generate
+        run: |
+          reference_year="$(date -u +%Y)"
+          python tools/holidays/country_year.py generate holiday-data --reference-year "$reference_year"
+          python tools/holidays/country_year.py validate holiday-data --reference-year "$reference_year" --source-commit "$GITHUB_SHA"
+          echo "reference-year=$reference_year" >> "$GITHUB_OUTPUT"
+      - name: Save verified output for the separate publishing process
+        uses: actions/upload-artifact@v4
+        with:
+          name: national-holiday-data
+          path: holiday-data/
+          if-no-files-found: error
+          overwrite: true
+
+  publish:
+    needs: generate
+    if: >-
+      github.repository == 'DuckSuLee/danlo-holidays' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-holiday-data
+          path: ${{ runner.temp }}/national-holiday-data
+      - name: Verify and publish the country/year data
+        env:
+          REFERENCE_YEAR: ${{ needs.generate.outputs.reference-year }}
+        run: |
+          git merge-base --is-ancestor "$GITHUB_SHA" HEAD
+          git diff --exit-code "$GITHUB_SHA" HEAD -- .github/workflows/national-holidays.yml tools/holidays/country_year.py
+
+          bundle="$RUNNER_TEMP/national-holiday-data"
+          test ! -L data
+          python -I tools/holidays/country_year.py validate "$bundle" --reference-year "$REFERENCE_YEAR" --source-commit "$GITHUB_SHA" --previous-directory data/v1
+
+          git rm -r --ignore-unmatch -- data/v1
+          test ! -e data/v1
+          test ! -L data/v1
+          mkdir -p data
+          cp -R -- "$bundle" data/v1
+          git add -A -- data/v1
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update national public holidays" -- data/v1
+          git push origin HEAD:refs/heads/main
